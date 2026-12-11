@@ -1082,5 +1082,14 @@
     "chat-ui-audit-20261210.Fh7R6x"
   ],
   "recovery_archive": "outside repository; local-only, never published",
-  "execution": "pending"
+  "execution": {
+    "status": "completed",
+    "targets_removed": 15,
+    "files_removed": 181,
+    "remote_commit_verified_before_cleanup": "022ce318fc63bd3b00d29c35b594515d3766b1d0",
+    "recovery_archive_verified": true,
+    "recovery_archive_sha256": "141d0fe2306fc84bb8ce8e27d5dceaec5283781ccafc0e6d7c28319c57a52067",
+    "preserved_research_and_unrelated_projects": true,
+    "boundary": "Removed only matching obsolete Sage document inventories after verifying the remote commit and the local recovery archive. No product, credentials, conversation attachments or unrelated project data were deleted."
+  }
 }

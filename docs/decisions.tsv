@@ -11,3 +11,5 @@ ts	phase	decision	why	evidence	result
 2026-12-11T15:49:26Z	review	补齐技能真实依赖及专家/流程依赖owner，移走专家页残留跨页面操作条款	独立复核发现表面覆盖仍缺责任人和前置，避免假关闭	02-to-spec.md R013/R054/R062/R063; 03-to-ticket.md T04/T06/T22/T24/T28	修订已写入，机械校验与13项测试待记录
 2026-12-11T15:50:17Z	verify	完成当前文档校验与13项校验器正负控	对缺映射、环、关键owner、依赖和验收内容设置可达失败，避免仅编号存在就通过	scripts/validate.py; scripts/test_validate.py	VERIFIED documentation checks and 13 tests; no product tests
 2026-12-11T15:53:19Z	publication	移除可选Actions文件，使用文档和本地脚本完成用户要求的推送	现有OAuth拒绝workflow变更，不扩大权限，不绕过GitHub授权	docs/review.md Git发布权限边界	远端仍为初始提交；原本地提交将保留在备份分支
+2026-12-11T15:56:14Z	publication	统一文档已通过现有GitHub CLI凭据非强制推送到main，仓库介绍已更新	保留原LICENSE与初始提交，不扩大workflow授权	commit 022ce318fc63bd3b00d29c35b594515d3766b1d0; docs/review.md	VERIFIED remote main and repository description
+2026-12-11T15:56:14Z	cleanup	远端核对后清理15个已备份旧稿目标，共181个文件	去除重复规范但保留仓外可恢复原稿，Monid和会话附件不在删除范围	cleanup-plan.json; docs/review.md	VERIFIED targets absent; backup member hashes matched; research preserved
