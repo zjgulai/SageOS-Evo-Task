@@ -1,0 +1,236 @@
+{
+  "schema": "sageos.evo.historical-evidence.v1",
+  "records": [
+    {
+      "id": "source-seam-14",
+      "kind": "historical-source-extracted-test",
+      "baseline": "69806403d178b24e13f29b2714c2fe37ace4d4a5",
+      "original_sha256": "446b5784054d4d5e290a460391347f762a4d6129221bdbba150ff907547a47f5",
+      "observed_count": 14,
+      "cases": [
+        {
+          "name": "queued prompts enter distinct turns and retain rpcId",
+          "observed_status": "PASS"
+        },
+        {
+          "name": "one step can claim two steer requests plus one queued request",
+          "observed_status": "PASS"
+        },
+        {
+          "name": "continuation step can have no new request identity",
+          "observed_status": "PASS"
+        },
+        {
+          "name": "injected notices retain their distinct source",
+          "observed_status": "PASS"
+        },
+        {
+          "name": "duplicate pending message identities are rejected",
+          "observed_status": "PASS"
+        },
+        {
+          "name": "steer arriving after abort is moved to the next turn",
+          "observed_status": "PASS"
+        },
+        {
+          "name": "native allowed policy cannot override a final denial",
+          "observed_status": "PASS"
+        },
+        {
+          "name": "nested PTC-shaped input reaches the same final guard",
+          "observed_status": "PASS"
+        },
+        {
+          "name": "approval allowed still runs the final denial guard",
+          "observed_status": "PASS"
+        },
+        {
+          "name": "permitted input reaches dispatch preparation",
+          "observed_status": "PASS"
+        },
+        {
+          "name": "an earlier policy denial never becomes allowed",
+          "observed_status": "PASS"
+        },
+        {
+          "name": "missing caller can fail closed in final guard",
+          "observed_status": "PASS"
+        },
+        {
+          "name": "tool admission and prompt assembly occur before pre-step range hook",
+          "observed_status": "PASS"
+        },
+        {
+          "name": "later pre-step exposes no fresh rpcId for a tool-driven continuation",
+          "observed_status": "PASS"
+        }
+      ],
+      "boundary": "Source-extracted inbox, delivery, pre-step, and final guard preparation methods with in-memory collaborator stubs. No Cordis lifecycle, real approval provider, PTC program, subagent execution, product bridge, network, or filesystem persistence integration.",
+      "product_acceptance": false
+    },
+    {
+      "id": "host-fixture-8",
+      "kind": "historical-isolated-real-loop-with-test-controllers",
+      "baseline": "69806403d178b24e13f29b2714c2fe37ace4d4a5",
+      "original_sha256": "7e84b2abbaf7a464310aabaf5d992ae2047e6c6d8c879d70e000838c0cf3fdbd",
+      "observed_count": 8,
+      "cases": [
+        {
+          "name": "two queued requests preserve distinct task ranges across turns",
+          "observed_status": "PASS"
+        },
+        {
+          "name": "steer enters next step and continuation retains the existing boundary",
+          "observed_status": "PASS"
+        },
+        {
+          "name": "selected range denies other base and raw MCP-shaped bypass before body",
+          "observed_status": "PASS"
+        },
+        {
+          "name": "missing trusted request binding fails closed despite valid user message",
+          "observed_status": "PASS"
+        },
+        {
+          "name": "revocation after search blocks reading its previously issued reference",
+          "observed_status": "PASS"
+        },
+        {
+          "name": "duplicate request receipt does not create a second turn or repeat body",
+          "observed_status": "PASS"
+        },
+        {
+          "name": "original product bridge rejects forged extra boundary fields",
+          "observed_status": "PASS"
+        },
+        {
+          "name": "negative control without prototype guard really reaches disallowed bodies",
+          "observed_status": "PASS"
+        }
+      ],
+      "boundary": "Real Cordis/DSH loop and original product prompt bridge, with trial range channel, text-only outer controller, fake tools/model and in-memory persistence. No real MCP/OAuth, production boot, PTC program, child process, OS isolation or restart persistence acceptance. Not rerun during consolidation.",
+      "product_acceptance": false
+    },
+    {
+      "id": "chat-projection-10",
+      "kind": "historical-fixture-projection-observations",
+      "baseline": "69806403d178b24e13f29b2714c2fe37ace4d4a5",
+      "original_sha256": "5c3e12de61c3063416186d5ce0619bc9d80c81e56c33948f973c88a5d6155fb1",
+      "observed_count": 10,
+      "cases": [
+        {
+          "name": "direct table projection works when complete fields are supplied",
+          "observation": {
+            "field": {
+              "kind": "table",
+              "columns": [
+                "产品",
+                "销量"
+              ],
+              "rows": [
+                [
+                  "A",
+                  "42"
+                ]
+              ]
+            }
+          },
+          "assertion_status": "PASS"
+        },
+        {
+          "name": "typed table name survives event fold but table fields never reach projector",
+          "observation": {
+            "declaredType": "table",
+            "shownField": {
+              "kind": "refused",
+              "code": "tool-result-field-invalid"
+            }
+          },
+          "assertion_status": "PASS"
+        },
+        {
+          "name": "JSON table envelope is identified but not unpacked for table renderer",
+          "observation": {
+            "declaredType": "table",
+            "shownField": {
+              "kind": "refused",
+              "code": "tool-result-field-invalid"
+            }
+          },
+          "assertion_status": "PASS"
+        },
+        {
+          "name": "plain JSON is rendered as raw text instead of business fields",
+          "observation": {
+            "shownField": {
+              "kind": "text",
+              "text": "{\"product\":\"A\",\"sales\":42,\"trace_id\":\"technical-id\"}"
+            }
+          },
+          "assertion_status": "PASS"
+        },
+        {
+          "name": "key-values type is retained but its structured fields are lost",
+          "observation": {
+            "shownField": {
+              "kind": "refused",
+              "code": "tool-result-field-invalid"
+            }
+          },
+          "assertion_status": "PASS"
+        },
+        {
+          "name": "tool image block does not resolve to the ready product artifact",
+          "observation": {
+            "declaredType": "image",
+            "shownField": {
+              "kind": "refused",
+              "code": "tool-result-field-invalid"
+            }
+          },
+          "assertion_status": "PASS"
+        },
+        {
+          "name": "assistant nontext image block is not emitted into text or turn parts",
+          "observation": {
+            "assistantText": "",
+            "turnParts": 0,
+            "caveat": "Block-handling test only; not evidence the current model adapter emits assistant images."
+          },
+          "assertion_status": "PASS"
+        },
+        {
+          "name": "pinned PTC inner event vocabulary is not represented in product tool fold",
+          "observation": {
+            "toolResults": 0,
+            "turnParts": 0,
+            "unapplied": 0
+          },
+          "assertion_status": "PASS"
+        },
+        {
+          "name": "generic failed tool result keeps failed trajectory but display result says read",
+          "observation": {
+            "trajectoryState": "failed",
+            "displayResultState": "read",
+            "text": "Error: permission denied"
+          },
+          "assertion_status": "PASS"
+        },
+        {
+          "name": "recognized web fetch metadata still produces a real link field",
+          "observation": {
+            "fields": [
+              "link",
+              "text"
+            ]
+          },
+          "assertion_status": "PASS"
+        }
+      ],
+      "boundary": "Unmodified pure event fold and tool-result projection with fixture input and artifact lookup substitute. Exact SessionChannel mapping reproduced from its read path. No Electron, DOM rendering, live model, real MCP or full session transport. PASS includes reproducing missing fields and raw outputs; it is not ten working UI features. Not rerun during consolidation.",
+      "product_acceptance": false
+    }
+  ],
+  "public_content": "Summarized fake-fixture observations only; no raw session event log, local paths, real credentials or third-party code."
+}

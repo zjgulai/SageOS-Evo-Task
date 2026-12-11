@@ -1,0 +1,3959 @@
+{
+  "schema": "sageos.evo.sources.v1",
+  "baseline": "69806403d178b24e13f29b2714c2fe37ace4d4a5",
+  "sources": [
+    {
+      "id": "EXT-V1",
+      "order": 1,
+      "date": "2026-12-10",
+      "title": "扩展能力基础V1",
+      "original_directory_name": "sage-extension-handoff-20261210.cVLf1L",
+      "files": [
+        {
+          "name": "02-to-spec.md",
+          "sha256": "e42f74c68d01e0266e7f69497d0e9e4da318a68a421de7b2e4bede55dc711b4c",
+          "bytes": 30560
+        },
+        {
+          "name": "03-to-ticket.md",
+          "sha256": "ea719921ad311f84dbb3a78e5d226a4fa31021990189ff79f886086765ecd533",
+          "bytes": 25720
+        },
+        {
+          "name": "README.md",
+          "sha256": "075f6b6225f66fb2c435eb8e2bf4fe12eb6712104fac080743cf5a4e5d415ecc",
+          "bytes": 4841
+        }
+      ],
+      "status": "superseded-by-unified-contract"
+    },
+    {
+      "id": "EXT-V2",
+      "order": 2,
+      "date": "2026-12-10",
+      "title": "扩展能力与前端增量V2",
+      "original_directory_name": "sage-extension-handoff-uiux-20261210.anG7O1",
+      "files": [
+        {
+          "name": "02-to-spec.md",
+          "sha256": "a6911d6a674817ea6c06f75478cd0718490ab5c02c08f58e9697e285cbee90d0",
+          "bytes": 49957
+        },
+        {
+          "name": "03-to-ticket.md",
+          "sha256": "ead62fd11be1472e00b0408a5ed131e960bd10f38c6070f81e1604d110876998",
+          "bytes": 45875
+        },
+        {
+          "name": "README.md",
+          "sha256": "d70b22fdd3901e9eb1787339982011a816b5c86041fe3300d92fbf72755dc625",
+          "bytes": 6826
+        }
+      ],
+      "status": "superseded-by-unified-contract"
+    },
+    {
+      "id": "CHAT-V3",
+      "order": 3,
+      "date": "2026-12-11",
+      "title": "Chat UI输出合同V3",
+      "original_directory_name": "sage-chat-ui-handoff-20261211",
+      "files": [
+        {
+          "name": "02-to-spec.md",
+          "sha256": "4df522683a9a9f0a1db559b8b066b5e1570ee35bdce3d3945a85b462ef7fac02",
+          "bytes": 4757
+        },
+        {
+          "name": "03-to-ticket.md",
+          "sha256": "d7c0dac7c95ac924521212335064ac5d3f3dfbfaf18138330e4a4d30cab6c207",
+          "bytes": 3521
+        },
+        {
+          "name": "README.md",
+          "sha256": "b528c9d15378ab7729e42fdedaf73ace38daca4f65c2a41d9944dec906bd4057",
+          "bytes": 1598
+        }
+      ],
+      "status": "superseded-by-unified-contract"
+    },
+    {
+      "id": "BE-V1",
+      "order": 4,
+      "date": "2026-12-11",
+      "title": "后端扩展架构V1",
+      "original_directory_name": "sage-backend-extension-handoff-20261211",
+      "files": [
+        {
+          "name": "02-backend-to-spec.md",
+          "sha256": "5adbe2774f4411e1433dcb7586aaa628c93d2061b566ab90cad810c8910b78c7",
+          "bytes": 2858
+        },
+        {
+          "name": "03-backend-to-ticket.md",
+          "sha256": "4137c2a555b10413a5bfecce077f5822f9b2760a6947aea3c4c546327c645c8f",
+          "bytes": 3576
+        },
+        {
+          "name": "README.md",
+          "sha256": "ae7f9dc785c34700a69eb02a4bc2063c2875216393b9dc9bd1aff1755e0edc66",
+          "bytes": 1277
+        }
+      ],
+      "status": "superseded-by-unified-contract"
+    },
+    {
+      "id": "FE-V1",
+      "order": 5,
+      "date": "2026-12-11",
+      "title": "前端扩展架构V1",
+      "original_directory_name": "sage-frontend-extension-handoff-20261211",
+      "files": [
+        {
+          "name": "01-frontend-to-spec.md",
+          "sha256": "be6b31e66c4971914cdb43656272f18df574f7abc12902e2f991d0441c67951a",
+          "bytes": 3735
+        },
+        {
+          "name": "02-frontend-to-ticket.md",
+          "sha256": "4c3a1393cda1ca0e1a935648c1e21d0cf96b5a1699ca2f6a8d1e970fcb133bb8",
+          "bytes": 3762
+        },
+        {
+          "name": "README.md",
+          "sha256": "a4d2c81a160c031d82f6c0963abc6c83353cc91d202e65a4c8eb19082f13eebb",
+          "bytes": 1223
+        }
+      ],
+      "status": "superseded-by-unified-contract"
+    },
+    {
+      "id": "IA-V2",
+      "order": 6,
+      "date": "2026-12-11",
+      "title": "信息架构前后端修订V2",
+      "original_directory_name": "sage-extension-ia-handoff-v2-20261211.QCGCNn",
+      "files": [
+        {
+          "name": "02-backend-to-spec.md",
+          "sha256": "b9e7e4bac2d343d676d84af23feae1decac1573e0b582841edabfb3c6aa8f741",
+          "bytes": 17459
+        },
+        {
+          "name": "03-backend-to-ticket.md",
+          "sha256": "9248ee3cf412cbf0163541d37109c20a8c0ff139b15e55b98a2386e5b34dcdd5",
+          "bytes": 10861
+        },
+        {
+          "name": "04-frontend-to-spec.md",
+          "sha256": "123ca78d9a20b5125c51cb59a96bce809b5441509ccdcd04d4d5a33ddc8f2b53",
+          "bytes": 12630
+        },
+        {
+          "name": "05-frontend-to-ticket.md",
+          "sha256": "5c9cbcab4c48e8b2405a311c4fbcb3ee7969226954401dd5d63111fb8828f086",
+          "bytes": 13525
+        },
+        {
+          "name": "README.md",
+          "sha256": "20915e1da6246b16db53fc82337f08f221d4a84a1df56d86d9995d3fabf5af00",
+          "bytes": 4357
+        }
+      ],
+      "status": "superseded-by-unified-contract"
+    }
+  ],
+  "requirements": [
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R001",
+      "title": "基座与活动仓保护",
+      "newIds": [
+        "EVO-R001"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R002",
+      "title": "统一扩展对象而非统一运行时",
+      "newIds": [
+        "EVO-R002",
+        "EVO-R005"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R003",
+      "title": "来源与状态分层",
+      "newIds": [
+        "EVO-R007",
+        "EVO-R028"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R004",
+      "title": "权限与隐私不被方法改变",
+      "newIds": [
+        "EVO-R001",
+        "EVO-R016",
+        "EVO-R023",
+        "EVO-R024",
+        "EVO-R095"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R005",
+      "title": "有正文的技能才可调用",
+      "newIds": [
+        "EVO-R010"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R006",
+      "title": "Provider 契约与加载来源",
+      "newIds": [
+        "EVO-R010"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R007",
+      "title": "用户显式加载",
+      "newIds": [
+        "EVO-R010"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R008",
+      "title": "Agent 自主加载",
+      "newIds": [
+        "EVO-R010"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R009",
+      "title": "解析与同名冲突",
+      "newIds": [
+        "EVO-R010",
+        "EVO-R013"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R010",
+      "title": "加载去重与回退",
+      "newIds": [
+        "EVO-R010"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R011",
+      "title": "Skill 可追溯与迁移门槛",
+      "newIds": [
+        "EVO-R010"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R012",
+      "title": "稳定 connectionId",
+      "newIds": [
+        "EVO-R006"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R013",
+      "title": "命名空间与展示名称",
+      "newIds": [
+        "EVO-R006",
+        "EVO-R025"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R014",
+      "title": "连接执行目标变化",
+      "newIds": [
+        "EVO-R006"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R015",
+      "title": "希望配置与实际配置",
+      "newIds": [
+        "EVO-R007",
+        "EVO-R009"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R016",
+      "title": "授权身份与秘密引用",
+      "newIds": [
+        "EVO-R006"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R017",
+      "title": "旧连接迁移",
+      "newIds": [
+        "EVO-R025",
+        "EVO-R006"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R018",
+      "title": "有界连接探测",
+      "newIds": [
+        "EVO-R006",
+        "EVO-R007"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R019",
+      "title": "双形态与单连接",
+      "newIds": [
+        "EVO-R015"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R020",
+      "title": "SourceRange 模型",
+      "newIds": [
+        "EVO-R015"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R021",
+      "title": "范围语义与修订",
+      "newIds": [
+        "EVO-R015"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R022",
+      "title": "资源和范围验证 owner",
+      "newIds": [
+        "EVO-R015"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R023",
+      "title": "不支持的范围与过滤",
+      "newIds": [
+        "EVO-R015"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R024",
+      "title": "主动选库边界",
+      "newIds": [
+        "EVO-R017",
+        "EVO-R016"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R025",
+      "title": "旧知识库兼容",
+      "newIds": [
+        "EVO-R025"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R026",
+      "title": "来源、内容与留存",
+      "newIds": [
+        "EVO-R024"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R027",
+      "title": "正式查询上下文桥",
+      "newIds": [
+        "EVO-R018"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R028",
+      "title": "输入认领到有效边界",
+      "newIds": [
+        "EVO-R018"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R029",
+      "title": "Queue、steer和并发",
+      "newIds": [
+        "EVO-R018"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R030",
+      "title": "Guard与可见性",
+      "newIds": [
+        "EVO-R019",
+        "EVO-R020"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R031",
+      "title": "SharedSearch合同",
+      "newIds": [
+        "EVO-R020"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R032",
+      "title": "SharedRead与引用",
+      "newIds": [
+        "EVO-R020"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R033",
+      "title": "Connector薄映射",
+      "newIds": [
+        "EVO-R020",
+        "EVO-R015"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R034",
+      "title": "原始MCP与内部派发",
+      "newIds": [
+        "EVO-R020",
+        "EVO-R021"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R035",
+      "title": "本地与其他检索入口",
+      "newIds": [
+        "EVO-R020",
+        "EVO-R016"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R036",
+      "title": "子Agent与旁路",
+      "newIds": [
+        "EVO-R021"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R037",
+      "title": "撤销、切换与失败",
+      "newIds": [
+        "EVO-R022"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R038",
+      "title": "预算与请求安全",
+      "newIds": [
+        "EVO-R024"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R039",
+      "title": "固定操作身份",
+      "newIds": [
+        "EVO-R008"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R040",
+      "title": "分步骤提交结果",
+      "newIds": [
+        "EVO-R008"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R041",
+      "title": "幂等知识库登记",
+      "newIds": [
+        "EVO-R008"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R042",
+      "title": "操作核对与恢复",
+      "newIds": [
+        "EVO-R008",
+        "EVO-R018"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R043",
+      "title": "单步骤重试",
+      "newIds": [
+        "EVO-R008",
+        "EVO-R024"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R044",
+      "title": "取消与清理",
+      "newIds": [
+        "EVO-R008",
+        "EVO-R022"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R045",
+      "title": "数据版本与功能回退",
+      "newIds": [
+        "EVO-R025",
+        "EVO-R027"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R046",
+      "title": "状态投影",
+      "newIds": [
+        "EVO-R027",
+        "EVO-R028"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R047",
+      "title": "部分成功与未知交互",
+      "newIds": [
+        "EVO-R008",
+        "EVO-R047",
+        "EVO-R061"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R048",
+      "title": "五类生命周期动作",
+      "newIds": [
+        "EVO-R022"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R049",
+      "title": "重启与任务反馈",
+      "newIds": [
+        "EVO-R009",
+        "EVO-R031",
+        "EVO-R051"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R050",
+      "title": "用户界面保持产品边界",
+      "newIds": [
+        "EVO-R036",
+        "EVO-R059"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R051",
+      "title": "基线与负控",
+      "newIds": [
+        "EVO-R029"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R052",
+      "title": "正式Host与模式覆盖",
+      "newIds": [
+        "EVO-R029",
+        "EVO-R021"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R053",
+      "title": "外部服务准入",
+      "newIds": [
+        "EVO-R029",
+        "EVO-R030"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R054",
+      "title": "失败注入与桌面验收",
+      "newIds": [
+        "EVO-R029",
+        "EVO-R096"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R055",
+      "title": "文档与门禁",
+      "newIds": [
+        "EVO-R001",
+        "EVO-R030"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V1",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R056",
+      "title": "证据层次与关闭",
+      "newIds": [
+        "EVO-R029",
+        "EVO-R030"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R001",
+      "title": "基座与活动仓保护",
+      "newIds": [
+        "EVO-R001"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R002",
+      "title": "统一扩展对象而非统一运行时",
+      "newIds": [
+        "EVO-R002",
+        "EVO-R005"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R003",
+      "title": "来源与状态分层",
+      "newIds": [
+        "EVO-R007",
+        "EVO-R028"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R004",
+      "title": "权限与隐私不被方法改变",
+      "newIds": [
+        "EVO-R001",
+        "EVO-R016",
+        "EVO-R023",
+        "EVO-R024",
+        "EVO-R095"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R005",
+      "title": "有正文的技能才可调用",
+      "newIds": [
+        "EVO-R010"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R006",
+      "title": "Provider 契约与加载来源",
+      "newIds": [
+        "EVO-R010"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R007",
+      "title": "用户显式加载",
+      "newIds": [
+        "EVO-R010"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R008",
+      "title": "Agent 自主加载",
+      "newIds": [
+        "EVO-R010"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R009",
+      "title": "解析与同名冲突",
+      "newIds": [
+        "EVO-R010",
+        "EVO-R013"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R010",
+      "title": "加载去重与回退",
+      "newIds": [
+        "EVO-R010"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R011",
+      "title": "Skill 可追溯与迁移门槛",
+      "newIds": [
+        "EVO-R010"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R012",
+      "title": "稳定 connectionId",
+      "newIds": [
+        "EVO-R006"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R013",
+      "title": "命名空间与展示名称",
+      "newIds": [
+        "EVO-R006",
+        "EVO-R025"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R014",
+      "title": "连接执行目标变化",
+      "newIds": [
+        "EVO-R006"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R015",
+      "title": "希望配置与实际配置",
+      "newIds": [
+        "EVO-R007",
+        "EVO-R009"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R016",
+      "title": "授权身份与秘密引用",
+      "newIds": [
+        "EVO-R006"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R017",
+      "title": "旧连接迁移",
+      "newIds": [
+        "EVO-R025",
+        "EVO-R006"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R018",
+      "title": "有界连接探测",
+      "newIds": [
+        "EVO-R006",
+        "EVO-R007"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R019",
+      "title": "双形态与单连接",
+      "newIds": [
+        "EVO-R015"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R020",
+      "title": "SourceRange 模型",
+      "newIds": [
+        "EVO-R015"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R021",
+      "title": "范围语义与修订",
+      "newIds": [
+        "EVO-R015"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R022",
+      "title": "资源和范围验证 owner",
+      "newIds": [
+        "EVO-R015"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R023",
+      "title": "不支持的范围与过滤",
+      "newIds": [
+        "EVO-R015"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R024",
+      "title": "主动选库边界",
+      "newIds": [
+        "EVO-R017",
+        "EVO-R016"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R025",
+      "title": "旧知识库兼容",
+      "newIds": [
+        "EVO-R025"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R026",
+      "title": "来源、内容与留存",
+      "newIds": [
+        "EVO-R024"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R027",
+      "title": "正式查询上下文桥",
+      "newIds": [
+        "EVO-R018"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R028",
+      "title": "输入认领到有效边界",
+      "newIds": [
+        "EVO-R018"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R029",
+      "title": "Queue、steer和并发",
+      "newIds": [
+        "EVO-R018"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R030",
+      "title": "Guard与可见性",
+      "newIds": [
+        "EVO-R019",
+        "EVO-R020"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R031",
+      "title": "SharedSearch合同",
+      "newIds": [
+        "EVO-R020"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R032",
+      "title": "SharedRead与引用",
+      "newIds": [
+        "EVO-R020"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R033",
+      "title": "Connector薄映射",
+      "newIds": [
+        "EVO-R020",
+        "EVO-R015"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R034",
+      "title": "原始MCP与内部派发",
+      "newIds": [
+        "EVO-R020",
+        "EVO-R021"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R035",
+      "title": "本地与其他检索入口",
+      "newIds": [
+        "EVO-R020",
+        "EVO-R016"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R036",
+      "title": "子Agent与旁路",
+      "newIds": [
+        "EVO-R021"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R037",
+      "title": "撤销、切换与失败",
+      "newIds": [
+        "EVO-R022"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R038",
+      "title": "预算与请求安全",
+      "newIds": [
+        "EVO-R024"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R039",
+      "title": "固定操作身份",
+      "newIds": [
+        "EVO-R008"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R040",
+      "title": "分步骤提交结果",
+      "newIds": [
+        "EVO-R008"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R041",
+      "title": "幂等知识库登记",
+      "newIds": [
+        "EVO-R008"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R042",
+      "title": "操作核对与恢复",
+      "newIds": [
+        "EVO-R008",
+        "EVO-R018"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R043",
+      "title": "单步骤重试",
+      "newIds": [
+        "EVO-R008",
+        "EVO-R024"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R044",
+      "title": "取消与清理",
+      "newIds": [
+        "EVO-R008",
+        "EVO-R022"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R045",
+      "title": "数据版本与功能回退",
+      "newIds": [
+        "EVO-R025",
+        "EVO-R027"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R046",
+      "title": "状态投影",
+      "newIds": [
+        "EVO-R027",
+        "EVO-R028"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R047",
+      "title": "部分成功与未知交互",
+      "newIds": [
+        "EVO-R008",
+        "EVO-R047",
+        "EVO-R061"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R048",
+      "title": "五类生命周期动作",
+      "newIds": [
+        "EVO-R022"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R049",
+      "title": "重启与任务反馈",
+      "newIds": [
+        "EVO-R009",
+        "EVO-R031",
+        "EVO-R051"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R050",
+      "title": "用户界面保持产品边界",
+      "newIds": [
+        "EVO-R036",
+        "EVO-R059"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R051",
+      "title": "基线与负控",
+      "newIds": [
+        "EVO-R029"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R052",
+      "title": "正式Host与模式覆盖",
+      "newIds": [
+        "EVO-R029",
+        "EVO-R021"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R053",
+      "title": "外部服务准入",
+      "newIds": [
+        "EVO-R029",
+        "EVO-R030"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R054",
+      "title": "失败注入与桌面验收",
+      "newIds": [
+        "EVO-R029",
+        "EVO-R096"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R055",
+      "title": "文档与门禁",
+      "newIds": [
+        "EVO-R001",
+        "EVO-R030"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R056",
+      "title": "证据层次与关闭",
+      "newIds": [
+        "EVO-R029",
+        "EVO-R030"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R057",
+      "title": "保留现有产品导航与视觉权威",
+      "newIds": [
+        "EVO-R031",
+        "EVO-R032",
+        "EVO-R033",
+        "EVO-R034",
+        "EVO-R035",
+        "EVO-R036",
+        "EVO-R060"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R058",
+      "title": "前端状态与接口兼容",
+      "newIds": [
+        "EVO-R066",
+        "EVO-R027",
+        "EVO-R063"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R059",
+      "title": "UI-01 扩展总览与市场",
+      "newIds": [
+        "EVO-R037",
+        "EVO-R038",
+        "EVO-R039",
+        "EVO-R040",
+        "EVO-R041",
+        "EVO-R042"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R060",
+      "title": "UI-02 技能列表、详情与使用",
+      "newIds": [
+        "EVO-R049",
+        "EVO-R050",
+        "EVO-R051",
+        "EVO-R052"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R061",
+      "title": "UI-03 连接器列表与详情",
+      "newIds": [
+        "EVO-R043",
+        "EVO-R044",
+        "EVO-R045",
+        "EVO-R046",
+        "EVO-R047",
+        "EVO-R048"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R062",
+      "title": "UI-04 连接配置、授权与保存反馈",
+      "newIds": [
+        "EVO-R047",
+        "EVO-R048"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R063",
+      "title": "UI-05 外部知识库创建与范围编辑",
+      "newIds": [
+        "EVO-R055",
+        "EVO-R056"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R064",
+      "title": "UI-06 知识库列表、详情与查询预览",
+      "newIds": [
+        "EVO-R056"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R065",
+      "title": "UI-07 专家默认知识库与技能关联",
+      "newIds": [
+        "EVO-R054"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R066",
+      "title": "UI-08 输入框技能、选库与发送预览",
+      "newIds": [
+        "EVO-R051"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R067",
+      "title": "UI-09 排队与执行中补充",
+      "newIds": [
+        "EVO-R051",
+        "EVO-R018"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R068",
+      "title": "UI-10 查询过程与来源引用",
+      "newIds": [
+        "EVO-R070",
+        "EVO-R056"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R069",
+      "title": "UI-11 对象内操作恢复与生命周期",
+      "newIds": [
+        "EVO-R047",
+        "EVO-R061",
+        "EVO-R063"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R070",
+      "title": "UI-12 工具目录、安全审批与诊断",
+      "newIds": [
+        "EVO-R058",
+        "EVO-R062"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R071",
+      "title": "可访问性与交互恢复",
+      "newIds": [
+        "EVO-R065"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "EXT-V2",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R072",
+      "title": "前端验收与交接",
+      "newIds": [
+        "EVO-R066",
+        "EVO-R096"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "CHAT-V3",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R073",
+      "title": "Action Seam",
+      "newIds": [
+        "EVO-R023",
+        "EVO-R062",
+        "EVO-R095"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "CHAT-V3",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R074",
+      "title": "Action Availability",
+      "newIds": [
+        "EVO-R062"
+      ],
+      "disposition": "corrected-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "CHAT-V3",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R075",
+      "title": "Idempotent Operations",
+      "newIds": [
+        "EVO-R008",
+        "EVO-R081",
+        "EVO-R095"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "CHAT-V3",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R076",
+      "title": "Unknown State Fallback",
+      "newIds": [
+        "EVO-R008",
+        "EVO-R074"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "CHAT-V3",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R077",
+      "title": "Unknown Tool Projection",
+      "newIds": [
+        "EVO-R068",
+        "EVO-R069"
+      ],
+      "disposition": "corrected-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "CHAT-V3",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R078",
+      "title": "Package Revision",
+      "newIds": [
+        "EVO-R076",
+        "EVO-R082"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "CHAT-V3",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R079",
+      "title": "Risk & Coverage Split",
+      "newIds": [
+        "EVO-R077"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "CHAT-V3",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R080",
+      "title": "Authorization Boundary",
+      "newIds": [
+        "EVO-R079"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "CHAT-V3",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R081",
+      "title": "Draft vs Saved",
+      "newIds": [
+        "EVO-R079",
+        "EVO-R080",
+        "EVO-R081"
+      ],
+      "disposition": "corrected-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "CHAT-V3",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R082",
+      "title": "Rewrite Conflict",
+      "newIds": [
+        "EVO-R080"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "CHAT-V3",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R083",
+      "title": "Occurrence Reference",
+      "newIds": [
+        "EVO-R078",
+        "EVO-R080"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "CHAT-V3",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R084",
+      "title": "Media Edit Degradation",
+      "newIds": [
+        "EVO-R080"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "CHAT-V3",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R085",
+      "title": "Core vs Derived Separation",
+      "newIds": [
+        "EVO-R084",
+        "EVO-R088"
+      ],
+      "disposition": "corrected-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "CHAT-V3",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R086",
+      "title": "Currency & TZ Match",
+      "newIds": [
+        "EVO-R086"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "CHAT-V3",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R087",
+      "title": "Missing Data Handling",
+      "newIds": [
+        "EVO-R085",
+        "EVO-R087"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "CHAT-V3",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R088",
+      "title": "Chart Data Constraint",
+      "newIds": [
+        "EVO-R094"
+      ],
+      "disposition": "corrected-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "CHAT-V3",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R089",
+      "title": "Hypothesis Phrasing",
+      "newIds": [
+        "EVO-R084",
+        "EVO-R090"
+      ],
+      "disposition": "corrected-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "CHAT-V3",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R090",
+      "title": "Funnel Integrity",
+      "newIds": [
+        "EVO-R088"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "CHAT-V3",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R091",
+      "title": "Evidence Level Badge",
+      "newIds": [
+        "EVO-R090"
+      ],
+      "disposition": "corrected-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "CHAT-V3",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R092",
+      "title": "Citation Highlighting",
+      "newIds": [
+        "EVO-R092"
+      ],
+      "disposition": "corrected-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "CHAT-V3",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R093",
+      "title": "Empty Result Fallback",
+      "newIds": [
+        "EVO-R093"
+      ],
+      "disposition": "corrected-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "CHAT-V3",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R094",
+      "title": "Conflict Highlighting",
+      "newIds": [
+        "EVO-R090",
+        "EVO-R093"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "CHAT-V3",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R095",
+      "title": "Sample Size Disclosure",
+      "newIds": [
+        "EVO-R091"
+      ],
+      "disposition": "corrected-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "CHAT-V3",
+      "file": "02-to-spec.md",
+      "oldId": "EXT-R096",
+      "title": "No Extrapolation",
+      "newIds": [
+        "EVO-R089",
+        "EVO-R091"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "BE-V1",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B001",
+      "title": "Connector Registry",
+      "newIds": [
+        "EVO-R005",
+        "EVO-R006"
+      ],
+      "disposition": "corrected-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "BE-V1",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B002",
+      "title": "Guard Interception",
+      "newIds": [
+        "EVO-R019"
+      ],
+      "disposition": "corrected-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "BE-V1",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B003",
+      "title": "Denial Propagation",
+      "newIds": [
+        "EVO-R019"
+      ],
+      "disposition": "corrected-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "BE-V1",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B004",
+      "title": "PTC Subagent Constraint",
+      "newIds": [
+        "EVO-R021"
+      ],
+      "disposition": "corrected-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "BE-V1",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B005",
+      "title": "Assembly Isolation",
+      "newIds": [
+        "EVO-R011"
+      ],
+      "disposition": "corrected-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "BE-V1",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B006",
+      "title": "Contextual Boundary",
+      "newIds": [
+        "EVO-R016",
+        "EVO-R017",
+        "EVO-R018"
+      ],
+      "disposition": "corrected-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "BE-V1",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B007",
+      "title": "SOP Migration Path",
+      "newIds": [
+        "EVO-R010"
+      ],
+      "disposition": "corrected-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "BE-V1",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B008",
+      "title": "State Recovery",
+      "newIds": [
+        "EVO-R008",
+        "EVO-R018"
+      ],
+      "disposition": "corrected-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "BE-V1",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B009",
+      "title": "Plugin Generational Immutability",
+      "newIds": [
+        "EVO-R009"
+      ],
+      "disposition": "corrected-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "BE-V1",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B010",
+      "title": "Skill Hot-Reloading",
+      "newIds": [
+        "EVO-R010"
+      ],
+      "disposition": "corrected-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "BE-V1",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B011",
+      "title": "Lifecycle Separation",
+      "newIds": [
+        "EVO-R007",
+        "EVO-R061"
+      ],
+      "disposition": "corrected-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "BE-V1",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B012",
+      "title": "Failed Install Rollback",
+      "newIds": [
+        "EVO-R009"
+      ],
+      "disposition": "corrected-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "FE-V1",
+      "file": "01-frontend-to-spec.md",
+      "oldId": "UI-EXT-001",
+      "title": "Market Entry",
+      "newIds": [
+        "EVO-R037",
+        "EVO-R052",
+        "EVO-R038"
+      ],
+      "disposition": "corrected-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "FE-V1",
+      "file": "01-frontend-to-spec.md",
+      "oldId": "UI-EXT-002",
+      "title": "Draft Selection",
+      "newIds": [
+        "EVO-R051"
+      ],
+      "disposition": "corrected-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "FE-V1",
+      "file": "01-frontend-to-spec.md",
+      "oldId": "UI-EXT-003",
+      "title": "Session Binding",
+      "newIds": [
+        "EVO-R054",
+        "EVO-R051"
+      ],
+      "disposition": "corrected-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "FE-V1",
+      "file": "01-frontend-to-spec.md",
+      "oldId": "UI-EXT-004",
+      "title": "Silent Fallback",
+      "newIds": [
+        "EVO-R062",
+        "EVO-R066"
+      ],
+      "disposition": "corrected-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "FE-V1",
+      "file": "01-frontend-to-spec.md",
+      "oldId": "UI-EXT-005",
+      "title": "Settings Folding",
+      "newIds": [
+        "EVO-R036",
+        "EVO-R037",
+        "EVO-R055",
+        "EVO-R058"
+      ],
+      "disposition": "corrected-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "FE-V1",
+      "file": "01-frontend-to-spec.md",
+      "oldId": "UI-EXT-006",
+      "title": "Dual-State Display",
+      "newIds": [
+        "EVO-R046"
+      ],
+      "disposition": "corrected-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "FE-V1",
+      "file": "01-frontend-to-spec.md",
+      "oldId": "UI-EXT-007",
+      "title": "Identity Hiding",
+      "newIds": [
+        "EVO-R048",
+        "EVO-R059"
+      ],
+      "disposition": "corrected-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "FE-V1",
+      "file": "01-frontend-to-spec.md",
+      "oldId": "UI-EXT-008",
+      "title": "Knowledge Base Linkage",
+      "newIds": [
+        "EVO-R048"
+      ],
+      "disposition": "corrected-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "FE-V1",
+      "file": "01-frontend-to-spec.md",
+      "oldId": "UI-EXT-009",
+      "title": "Action Seam Interception",
+      "newIds": [
+        "EVO-R047",
+        "EVO-R061"
+      ],
+      "disposition": "corrected-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "FE-V1",
+      "file": "01-frontend-to-spec.md",
+      "oldId": "UI-EXT-010",
+      "title": "Plugin Immutability Notification",
+      "newIds": [
+        "EVO-R061"
+      ],
+      "disposition": "corrected-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "FE-V1",
+      "file": "01-frontend-to-spec.md",
+      "oldId": "UI-EXT-011",
+      "title": "Connector Auth Flow",
+      "newIds": [
+        "EVO-R046",
+        "EVO-R047"
+      ],
+      "disposition": "corrected-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "FE-V1",
+      "file": "01-frontend-to-spec.md",
+      "oldId": "UI-EXT-012",
+      "title": "Skill Hot-Reload Notification",
+      "newIds": [
+        "EVO-R051",
+        "EVO-R061"
+      ],
+      "disposition": "corrected-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "FE-V1",
+      "file": "01-frontend-to-spec.md",
+      "oldId": "UI-EXT-013",
+      "title": "Error Precision",
+      "newIds": [
+        "EVO-R061",
+        "EVO-R062"
+      ],
+      "disposition": "corrected-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "FE-V1",
+      "file": "01-frontend-to-spec.md",
+      "oldId": "UI-EXT-014",
+      "title": "Restart Prompting",
+      "newIds": [
+        "EVO-R061"
+      ],
+      "disposition": "corrected-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B001",
+      "title": "基座和共享写面",
+      "newIds": [
+        "EVO-R001"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B002",
+      "title": "分发单位和能力对象分离",
+      "newIds": [
+        "EVO-R002"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B003",
+      "title": "组织和业务归属",
+      "newIds": [
+        "EVO-R003"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B004",
+      "title": "包贡献与影响清单",
+      "newIds": [
+        "EVO-R004"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B005",
+      "title": "连接器聚合但不混同协议",
+      "newIds": [
+        "EVO-R005"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B006",
+      "title": "稳定身份与凭据隔离",
+      "newIds": [
+        "EVO-R006"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B007",
+      "title": "六项独立事实",
+      "newIds": [
+        "EVO-R007"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B008",
+      "title": "操作结果与分步骤恢复",
+      "newIds": [
+        "EVO-R008"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B009",
+      "title": "扩展包运行代际",
+      "newIds": [
+        "EVO-R009"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B010",
+      "title": "技能保存、发现和加载",
+      "newIds": [
+        "EVO-R010"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B011",
+      "title": "可信后端组装",
+      "newIds": [
+        "EVO-R011"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B012",
+      "title": "主题专家、流程和开放任务",
+      "newIds": [
+        "EVO-R012"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B013",
+      "title": "声明依赖与注册状态",
+      "newIds": [
+        "EVO-R013"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B014",
+      "title": "知识沉淀层级",
+      "newIds": [
+        "EVO-R014"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B015",
+      "title": "外部知识库和资料范围",
+      "newIds": [
+        "EVO-R015"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B016",
+      "title": "授权交集按资源类型解释",
+      "newIds": [
+        "EVO-R016"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B017",
+      "title": "选择意图与任务修订",
+      "newIds": [
+        "EVO-R017"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B018",
+      "title": "请求、步骤和执行关联",
+      "newIds": [
+        "EVO-R018"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B019",
+      "title": "最终 guard 的边界",
+      "newIds": [
+        "EVO-R019"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B020",
+      "title": "工具来源与受控派发",
+      "newIds": [
+        "EVO-R020"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B021",
+      "title": "PTC、子代理和其他入口",
+      "newIds": [
+        "EVO-R021"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B022",
+      "title": "撤权与在途操作",
+      "newIds": [
+        "EVO-R022"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B023",
+      "title": "业务行动不是模型按钮",
+      "newIds": [
+        "EVO-R023"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B024",
+      "title": "记录和内容留存",
+      "newIds": [
+        "EVO-R024"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B025",
+      "title": "旧数据和深链迁移",
+      "newIds": [
+        "EVO-R025"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B026",
+      "title": "市场和管理共用真实目录",
+      "newIds": [
+        "EVO-R026"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B027",
+      "title": "共享 DTO 和缺失语义",
+      "newIds": [
+        "EVO-R027"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B028",
+      "title": "主状态与详细事实",
+      "newIds": [
+        "EVO-R028"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B029",
+      "title": "分层测试和门禁",
+      "newIds": [
+        "EVO-R029"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "02-backend-to-spec.md",
+      "oldId": "EXT-B030",
+      "title": "生产与设计准入",
+      "newIds": [
+        "EVO-R030"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "04-frontend-to-spec.md",
+      "oldId": "UI-EXT-001",
+      "title": "工作流置顶",
+      "newIds": [
+        "EVO-R031"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "04-frontend-to-spec.md",
+      "oldId": "UI-EXT-002",
+      "title": "资源及固定骨架",
+      "newIds": [
+        "EVO-R032"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "04-frontend-to-spec.md",
+      "oldId": "UI-EXT-003",
+      "title": "工作流与动态待办",
+      "newIds": [
+        "EVO-R033"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "04-frontend-to-spec.md",
+      "oldId": "UI-EXT-004",
+      "title": "工作流页面范围",
+      "newIds": [
+        "EVO-R034"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "04-frontend-to-spec.md",
+      "oldId": "UI-EXT-005",
+      "title": "导航契约同步",
+      "newIds": [
+        "EVO-R035"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "04-frontend-to-spec.md",
+      "oldId": "UI-EXT-006",
+      "title": "页面不等于新增系统",
+      "newIds": [
+        "EVO-R036"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "04-frontend-to-spec.md",
+      "oldId": "UI-EXT-007",
+      "title": "顶部分类",
+      "newIds": [
+        "EVO-R037"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "04-frontend-to-spec.md",
+      "oldId": "UI-EXT-008",
+      "title": "命名与 A19 迁移",
+      "newIds": [
+        "EVO-R038"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "04-frontend-to-spec.md",
+      "oldId": "UI-EXT-009",
+      "title": "分类边界说明",
+      "newIds": [
+        "EVO-R039"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "04-frontend-to-spec.md",
+      "oldId": "UI-EXT-010",
+      "title": "内置与市场扩展包",
+      "newIds": [
+        "EVO-R040"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "04-frontend-to-spec.md",
+      "oldId": "UI-EXT-011",
+      "title": "贡献能力段",
+      "newIds": [
+        "EVO-R041"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "04-frontend-to-spec.md",
+      "oldId": "UI-EXT-012",
+      "title": "停用与卸载影响",
+      "newIds": [
+        "EVO-R042"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "04-frontend-to-spec.md",
+      "oldId": "UI-EXT-013",
+      "title": "连接器用途筛选",
+      "newIds": [
+        "EVO-R043"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "04-frontend-to-spec.md",
+      "oldId": "UI-EXT-014",
+      "title": "卡片单主状态",
+      "newIds": [
+        "EVO-R044"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "04-frontend-to-spec.md",
+      "oldId": "UI-EXT-015",
+      "title": "连接器详情分段",
+      "newIds": [
+        "EVO-R045"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "04-frontend-to-spec.md",
+      "oldId": "UI-EXT-016",
+      "title": "当前配置与待生效配置",
+      "newIds": [
+        "EVO-R046"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "04-frontend-to-spec.md",
+      "oldId": "UI-EXT-017",
+      "title": "A18b 分步反馈",
+      "newIds": [
+        "EVO-R047"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "04-frontend-to-spec.md",
+      "oldId": "UI-EXT-018",
+      "title": "多库关联和身份隐藏",
+      "newIds": [
+        "EVO-R048"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "04-frontend-to-spec.md",
+      "oldId": "UI-EXT-019",
+      "title": "技能用途与来源",
+      "newIds": [
+        "EVO-R049"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "04-frontend-to-spec.md",
+      "oldId": "UI-EXT-020",
+      "title": "技能依赖",
+      "newIds": [
+        "EVO-R050"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "04-frontend-to-spec.md",
+      "oldId": "UI-EXT-021",
+      "title": "选择、发现和加载",
+      "newIds": [
+        "EVO-R051"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "04-frontend-to-spec.md",
+      "oldId": "UI-EXT-022",
+      "title": "市场安装和使用动作分开",
+      "newIds": [
+        "EVO-R052"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "04-frontend-to-spec.md",
+      "oldId": "UI-EXT-023",
+      "title": "专家目录承接",
+      "newIds": [
+        "EVO-R053"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "04-frontend-to-spec.md",
+      "oldId": "UI-EXT-024",
+      "title": "专家三元组装",
+      "newIds": [
+        "EVO-R054"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "04-frontend-to-spec.md",
+      "oldId": "UI-EXT-025",
+      "title": "知识分类与沉淀归属",
+      "newIds": [
+        "EVO-R055"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "04-frontend-to-spec.md",
+      "oldId": "UI-EXT-026",
+      "title": "受控预览五态",
+      "newIds": [
+        "EVO-R056"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "04-frontend-to-spec.md",
+      "oldId": "UI-EXT-027",
+      "title": "权限说明和作用域",
+      "newIds": [
+        "EVO-R057"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "04-frontend-to-spec.md",
+      "oldId": "UI-EXT-028",
+      "title": "工具目录来源与权限",
+      "newIds": [
+        "EVO-R058"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "04-frontend-to-spec.md",
+      "oldId": "UI-EXT-029",
+      "title": "用户文案与诊断",
+      "newIds": [
+        "EVO-R059"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "04-frontend-to-spec.md",
+      "oldId": "UI-EXT-030",
+      "title": "2.7 工艺保护",
+      "newIds": [
+        "EVO-R060"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "04-frontend-to-spec.md",
+      "oldId": "UI-EXT-031",
+      "title": "生命周期通知按事实",
+      "newIds": [
+        "EVO-R061"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "04-frontend-to-spec.md",
+      "oldId": "UI-EXT-032",
+      "title": "动作和阻塞",
+      "newIds": [
+        "EVO-R062"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "04-frontend-to-spec.md",
+      "oldId": "UI-EXT-033",
+      "title": "状态矩阵和历史保护",
+      "newIds": [
+        "EVO-R063"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "04-frontend-to-spec.md",
+      "oldId": "UI-EXT-034",
+      "title": "画布和设计文档同步",
+      "newIds": [
+        "EVO-R064"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "04-frontend-to-spec.md",
+      "oldId": "UI-EXT-035",
+      "title": "回归与无工艺回退",
+      "newIds": [
+        "EVO-R065"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    },
+    {
+      "source": "IA-V2",
+      "file": "04-frontend-to-spec.md",
+      "oldId": "UI-EXT-036",
+      "title": "后端依赖与交付状态",
+      "newIds": [
+        "EVO-R066"
+      ],
+      "disposition": "retained-and-merged",
+      "rule": "Latest explicit decisions and docs/consolidation.md resolve conflicts; legacy text is not a parallel specification."
+    }
+  ],
+  "tickets": [
+    {
+      "source": "EXT-V1",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T00",
+      "title": "基线核对与正式文档落档",
+      "newIds": [
+        "EVO-T01",
+        "EVO-T29",
+        "EVO-T30"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V1",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T01",
+      "title": "正式可信范围桥",
+      "newIds": [
+        "EVO-T06"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V1",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T02",
+      "title": "输入认领到有效步骤边界",
+      "newIds": [
+        "EVO-T06"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V1",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T03",
+      "title": "最终guard与正式Host回归",
+      "newIds": [
+        "EVO-T08",
+        "EVO-T29"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V1",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T04",
+      "title": "稳定连接身份和配置修订",
+      "newIds": [
+        "EVO-T03"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V1",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T05",
+      "title": "授权修订与秘密切换",
+      "newIds": [
+        "EVO-T03"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V1",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T06",
+      "title": "遗留连接与知识库关联迁移",
+      "newIds": [
+        "EVO-T11"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V1",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T07",
+      "title": "SourceRange和知识库数据升级",
+      "newIds": [
+        "EVO-T05"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V1",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T08",
+      "title": "Connector范围映射与假服务",
+      "newIds": [
+        "EVO-T05",
+        "EVO-T07"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V1",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T09",
+      "title": "共享搜索和读取工具",
+      "newIds": [
+        "EVO-T07"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V1",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T10",
+      "title": "本地检索与自动注入范围对齐",
+      "newIds": [
+        "EVO-T07"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V1",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T11",
+      "title": "PTC真实内层派发",
+      "newIds": [
+        "EVO-T09"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V1",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T12",
+      "title": "本进程子Agent与旁路部署准入",
+      "newIds": [
+        "EVO-T09"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V1",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T13",
+      "title": "可恢复登记操作与幂等store",
+      "newIds": [
+        "EVO-T10"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V1",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T14",
+      "title": "核对、重试与停止接口",
+      "newIds": [
+        "EVO-T10"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V1",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T15",
+      "title": "暂停、移除、删除与撤权",
+      "newIds": [
+        "EVO-T10"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V1",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T16",
+      "title": "状态投影与桌面恢复交互",
+      "newIds": [
+        "EVO-T01",
+        "EVO-T18"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V1",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T17",
+      "title": "内置SOP Provider与正文对账",
+      "newIds": [
+        "EVO-T04"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V1",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T18",
+      "title": "用户与Agent双入口接线",
+      "newIds": [
+        "EVO-T04"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V1",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T19",
+      "title": "Skill去重、回退与目录测量",
+      "newIds": [
+        "EVO-T04"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V1",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T20",
+      "title": "故障注入与全链路回归",
+      "newIds": [
+        "EVO-T29"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V1",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T21",
+      "title": "首个真实外部服务准入",
+      "newIds": [
+        "EVO-T29"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V1",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T22",
+      "title": "正式门禁、安装验收与交接",
+      "newIds": [
+        "EVO-T30"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V2",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T00",
+      "title": "基线核对与正式文档落档",
+      "newIds": [
+        "EVO-T01",
+        "EVO-T29",
+        "EVO-T30"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V2",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T01",
+      "title": "正式可信范围桥",
+      "newIds": [
+        "EVO-T06"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V2",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T02",
+      "title": "输入认领到有效步骤边界",
+      "newIds": [
+        "EVO-T06"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V2",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T03",
+      "title": "最终guard与正式Host回归",
+      "newIds": [
+        "EVO-T08",
+        "EVO-T29"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V2",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T04",
+      "title": "稳定连接身份和配置修订",
+      "newIds": [
+        "EVO-T03"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V2",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T05",
+      "title": "授权修订与秘密切换",
+      "newIds": [
+        "EVO-T03"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V2",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T06",
+      "title": "遗留连接与知识库关联迁移",
+      "newIds": [
+        "EVO-T11"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V2",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T07",
+      "title": "SourceRange和知识库数据升级",
+      "newIds": [
+        "EVO-T05"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V2",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T08",
+      "title": "Connector范围映射与假服务",
+      "newIds": [
+        "EVO-T05",
+        "EVO-T07"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V2",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T09",
+      "title": "共享搜索和读取工具",
+      "newIds": [
+        "EVO-T07"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V2",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T10",
+      "title": "本地检索与自动注入范围对齐",
+      "newIds": [
+        "EVO-T07"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V2",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T11",
+      "title": "PTC真实内层派发",
+      "newIds": [
+        "EVO-T09"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V2",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T12",
+      "title": "本进程子Agent与旁路部署准入",
+      "newIds": [
+        "EVO-T09"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V2",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T13",
+      "title": "可恢复登记操作与幂等store",
+      "newIds": [
+        "EVO-T10"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V2",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T14",
+      "title": "核对、重试与停止接口",
+      "newIds": [
+        "EVO-T10"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V2",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T15",
+      "title": "暂停、移除、删除与撤权",
+      "newIds": [
+        "EVO-T10"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V2",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T16",
+      "title": "Main状态与前端DTO兼容合同",
+      "newIds": [
+        "EVO-T01",
+        "EVO-T18"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V2",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T17",
+      "title": "内置SOP Provider与正文对账",
+      "newIds": [
+        "EVO-T04"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V2",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T18",
+      "title": "用户与Agent双入口接线",
+      "newIds": [
+        "EVO-T04"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V2",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T19",
+      "title": "Skill去重、回退与目录测量",
+      "newIds": [
+        "EVO-T04"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V2",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T20",
+      "title": "故障注入与全链路回归",
+      "newIds": [
+        "EVO-T29"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V2",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T21",
+      "title": "首个真实外部服务准入",
+      "newIds": [
+        "EVO-T29"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V2",
+      "file": "03-to-ticket.md",
+      "oldId": "EXT-T22",
+      "title": "正式门禁、安装验收与交接",
+      "newIds": [
+        "EVO-T30"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V2",
+      "file": "03-to-ticket.md",
+      "oldId": "UI-T00",
+      "title": "前端消费清单、fixture与视觉规划",
+      "newIds": [
+        "EVO-T01",
+        "EVO-T17",
+        "EVO-T18"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V2",
+      "file": "03-to-ticket.md",
+      "oldId": "UI-T01",
+      "title": "UI-01扩展总览与市场",
+      "newIds": [
+        "EVO-T19"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V2",
+      "file": "03-to-ticket.md",
+      "oldId": "UI-T02",
+      "title": "UI-02技能列表、详情与使用",
+      "newIds": [
+        "EVO-T21"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V2",
+      "file": "03-to-ticket.md",
+      "oldId": "UI-T03",
+      "title": "UI-03连接器列表与详情",
+      "newIds": [
+        "EVO-T20"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V2",
+      "file": "03-to-ticket.md",
+      "oldId": "UI-T04",
+      "title": "UI-04配置、授权与保存反馈",
+      "newIds": [
+        "EVO-T20"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V2",
+      "file": "03-to-ticket.md",
+      "oldId": "UI-T05",
+      "title": "UI-05外部库创建与范围编辑",
+      "newIds": [
+        "EVO-T23"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V2",
+      "file": "03-to-ticket.md",
+      "oldId": "UI-T06",
+      "title": "UI-06知识库列表、详情与查询预览",
+      "newIds": [
+        "EVO-T23"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V2",
+      "file": "03-to-ticket.md",
+      "oldId": "UI-T07",
+      "title": "UI-07专家知识库与技能关联",
+      "newIds": [
+        "EVO-T22"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V2",
+      "file": "03-to-ticket.md",
+      "oldId": "UI-T08",
+      "title": "UI-08输入框选择与发送预览",
+      "newIds": [
+        "EVO-T21"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V2",
+      "file": "03-to-ticket.md",
+      "oldId": "UI-T09",
+      "title": "UI-09排队与执行中补充",
+      "newIds": [
+        "EVO-T21"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V2",
+      "file": "03-to-ticket.md",
+      "oldId": "UI-T10",
+      "title": "UI-10查询过程与来源",
+      "newIds": [
+        "EVO-T24"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V2",
+      "file": "03-to-ticket.md",
+      "oldId": "UI-T11",
+      "title": "UI-11操作恢复与生命周期",
+      "newIds": [
+        "EVO-T28"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V2",
+      "file": "03-to-ticket.md",
+      "oldId": "UI-T12",
+      "title": "UI-12工具、安全与诊断",
+      "newIds": [
+        "EVO-T23",
+        "EVO-T28"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "EXT-V2",
+      "file": "03-to-ticket.md",
+      "oldId": "UI-T13",
+      "title": "前端跨模块、可访问与桌面验收",
+      "newIds": [
+        "EVO-T30"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "CHAT-V3",
+      "file": "03-to-ticket.md",
+      "oldId": "UI-T14",
+      "title": "DTO 投影层改造 (`tool-results.ts`)",
+      "newIds": [
+        "EVO-T12",
+        "EVO-T24"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "CHAT-V3",
+      "file": "03-to-ticket.md",
+      "oldId": "UI-T15",
+      "title": "Action Seam & 安全拦截层对接",
+      "newIds": [
+        "EVO-T10",
+        "EVO-T28"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "CHAT-V3",
+      "file": "03-to-ticket.md",
+      "oldId": "UI-T16",
+      "title": "独立站数据诊断卡开发",
+      "newIds": [
+        "EVO-T15",
+        "EVO-T26"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "CHAT-V3",
+      "file": "03-to-ticket.md",
+      "oldId": "UI-T17",
+      "title": "市场洞察与证据卡开发",
+      "newIds": [
+        "EVO-T16",
+        "EVO-T27"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "CHAT-V3",
+      "file": "03-to-ticket.md",
+      "oldId": "UI-T18",
+      "title": "内容审核 UI 状态防误报加固",
+      "newIds": [
+        "EVO-T13",
+        "EVO-T14",
+        "EVO-T25"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "BE-V1",
+      "file": "03-backend-to-ticket.md",
+      "oldId": "BE-T01",
+      "title": "建立统一连接器注册中心 (Connector Registry)",
+      "newIds": [
+        "EVO-T01",
+        "EVO-T03"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "BE-V1",
+      "file": "03-backend-to-ticket.md",
+      "oldId": "BE-T02",
+      "title": "实现基于 Cordis 的 Connector Guard 拦截器",
+      "newIds": [
+        "EVO-T08",
+        "EVO-T09"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "BE-V1",
+      "file": "03-backend-to-ticket.md",
+      "oldId": "BE-T03",
+      "title": "搭建组装层 (Assembly Layer) 及上下文绑定机制",
+      "newIds": [
+        "EVO-T06"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "BE-V1",
+      "file": "03-backend-to-ticket.md",
+      "oldId": "BE-T04",
+      "title": "改造外部知识库的按需受控路由",
+      "newIds": [
+        "EVO-T05",
+        "EVO-T07",
+        "EVO-T08"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "BE-V1",
+      "file": "03-backend-to-ticket.md",
+      "oldId": "BE-T05",
+      "title": "梳理并隔离 MCP/Plugin 与 Skill 的生命周期状态",
+      "newIds": [
+        "EVO-T02",
+        "EVO-T03",
+        "EVO-T04"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "FE-V1",
+      "file": "02-frontend-to-ticket.md",
+      "oldId": "FE-T01",
+      "title": "扩展市场组装层视图重构",
+      "newIds": [
+        "EVO-T17",
+        "EVO-T19"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "FE-V1",
+      "file": "02-frontend-to-ticket.md",
+      "oldId": "FE-T02",
+      "title": "会话级别扩展状态绑定与显示",
+      "newIds": [
+        "EVO-T18",
+        "EVO-T22",
+        "EVO-T28"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "FE-V1",
+      "file": "02-frontend-to-ticket.md",
+      "oldId": "FE-T03",
+      "title": "原子层管理面板双态展示开发",
+      "newIds": [
+        "EVO-T20"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "FE-V1",
+      "file": "02-frontend-to-ticket.md",
+      "oldId": "FE-T04",
+      "title": "生命周期精准通知器组件升级",
+      "newIds": [
+        "EVO-T28"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "IA-V2",
+      "file": "03-backend-to-ticket.md",
+      "oldId": "BE-T01",
+      "title": "正式对象、DTO 和兼容合同",
+      "newIds": [
+        "EVO-T01"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "IA-V2",
+      "file": "03-backend-to-ticket.md",
+      "oldId": "BE-T02",
+      "title": "扩展包贡献、来源和影响目录",
+      "newIds": [
+        "EVO-T02"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "IA-V2",
+      "file": "03-backend-to-ticket.md",
+      "oldId": "BE-T03",
+      "title": "连接身份、凭据和状态恢复",
+      "newIds": [
+        "EVO-T03",
+        "EVO-T10"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "IA-V2",
+      "file": "03-backend-to-ticket.md",
+      "oldId": "BE-T04",
+      "title": "技能依赖、Provider 和加载事实",
+      "newIds": [
+        "EVO-T04"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "IA-V2",
+      "file": "03-backend-to-ticket.md",
+      "oldId": "BE-T05",
+      "title": "知识归属、多库绑定和资料范围",
+      "newIds": [
+        "EVO-T05",
+        "EVO-T07"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "IA-V2",
+      "file": "03-backend-to-ticket.md",
+      "oldId": "BE-T06",
+      "title": "后端组装与步骤上下文绑定",
+      "newIds": [
+        "EVO-T06"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "IA-V2",
+      "file": "03-backend-to-ticket.md",
+      "oldId": "BE-T07",
+      "title": "原生 guard、受控派发和撤权",
+      "newIds": [
+        "EVO-T08"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "IA-V2",
+      "file": "03-backend-to-ticket.md",
+      "oldId": "BE-T08",
+      "title": "PTC、child 与旁路准入",
+      "newIds": [
+        "EVO-T09"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "IA-V2",
+      "file": "03-backend-to-ticket.md",
+      "oldId": "BE-T09",
+      "title": "行动提案、审批和操作核对",
+      "newIds": [
+        "EVO-T10",
+        "EVO-T28"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "IA-V2",
+      "file": "03-backend-to-ticket.md",
+      "oldId": "BE-T10",
+      "title": "数据、目录和深链迁移整合",
+      "newIds": [
+        "EVO-T11"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "IA-V2",
+      "file": "03-backend-to-ticket.md",
+      "oldId": "BE-T11",
+      "title": "后端综合回归与交付登记",
+      "newIds": [
+        "EVO-T29"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "IA-V2",
+      "file": "05-frontend-to-ticket.md",
+      "oldId": "FE-T01",
+      "title": "导航、路由和设计契约迁移",
+      "newIds": [
+        "EVO-T17"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "IA-V2",
+      "file": "05-frontend-to-ticket.md",
+      "oldId": "FE-T02",
+      "title": "扩展三分类与 A19 兼容迁移",
+      "newIds": [
+        "EVO-T19"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "IA-V2",
+      "file": "05-frontend-to-ticket.md",
+      "oldId": "FE-T03",
+      "title": "共享客户端 DTO、解析与缺失状态",
+      "newIds": [
+        "EVO-T18"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "IA-V2",
+      "file": "05-frontend-to-ticket.md",
+      "oldId": "FE-T04",
+      "title": "扩展包贡献及安装影响 UI",
+      "newIds": [
+        "EVO-T19"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "IA-V2",
+      "file": "05-frontend-to-ticket.md",
+      "oldId": "FE-T05",
+      "title": "连接器列表、详情和分步反馈",
+      "newIds": [
+        "EVO-T20"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "IA-V2",
+      "file": "05-frontend-to-ticket.md",
+      "oldId": "FE-T06",
+      "title": "技能用途、依赖与真实加载 UI",
+      "newIds": [
+        "EVO-T21"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "IA-V2",
+      "file": "05-frontend-to-ticket.md",
+      "oldId": "FE-T07",
+      "title": "专家统一目录和组装信息",
+      "newIds": [
+        "EVO-T22"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "IA-V2",
+      "file": "05-frontend-to-ticket.md",
+      "oldId": "FE-T08",
+      "title": "知识归属、预览及工具策略说明",
+      "newIds": [
+        "EVO-T23"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "IA-V2",
+      "file": "05-frontend-to-ticket.md",
+      "oldId": "FE-T09",
+      "title": "生命周期、动作和状态更新整合",
+      "newIds": [
+        "EVO-T28"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    },
+    {
+      "source": "IA-V2",
+      "file": "05-frontend-to-ticket.md",
+      "oldId": "FE-T10",
+      "title": "2.7 工艺、主题与综合验收",
+      "newIds": [
+        "EVO-T30"
+      ],
+      "disposition": "merged; obsolete implementation assumptions removed"
+    }
+  ],
+  "boundary": "Historical IDs are qualified by source; old versions and duplicate archives are not executable plans."
+}

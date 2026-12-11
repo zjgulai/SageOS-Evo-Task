@@ -1,0 +1,22 @@
+{
+  "repository": "https://github.com/zjgulai/Sanbao",
+  "commit": "69806403d178b24e13f29b2714c2fe37ace4d4a5",
+  "dsh": "0.2.2-rc.5",
+  "evidence_scope": "Source and historical fixture evidence only; current product implementation remains unverified.",
+  "verified_paths": [
+    "apps/sage-shell/DESIGN.md",
+    "docs/specs/2026-11-09-figma-final-surface-contract.json",
+    "apps/sage-shell/src/product/app/desktop/desktop-sidebar-shell.tsx",
+    "apps/sage-shell/src/product/app/desktop/ui/sidebar-nav-groups.tsx",
+    "apps/sage-shell/src/main/extensions/plugin-install.ts",
+    "apps/sage-shell/src/main/extensions/mcp.ts",
+    "apps/sage-shell/src/main/extensions/skill-install.ts",
+    "apps/sage-shell/src/main/knowledge/knowledge-store.ts",
+    "apps/sage-shell/src/main/knowledge/expert-kb-bindings.ts",
+    "apps/sage-shell/src/main/session/session-channel-fold.ts",
+    "apps/sage-shell/src/main/session/tool-results.ts",
+    "apps/sage-shell/src/product/app/desktop/session/session-assembly.ts",
+    "apps/sage-shell/src/product/app/desktop/session/session-card-registry.tsx",
+    "scripts/gates/figma-surface-alignment.test.mjs"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "sageos.evo.document-checks.v1",
+  "runs": [
+    {
+      "name": "canonical-documents",
+      "command": "python3 -I scripts/validate.py",
+      "exit_code": 0,
+      "stdout": "{\n  \"status\": \"passed\",\n  \"counts\": {\n    \"requirements\": 96,\n    \"tickets\": 30,\n    \"sourcePackages\": 6,\n    \"legacyRequirements\": 244,\n    \"legacyTickets\": 95\n  },\n  \"errors\": [],\n  \"scope\": \"Document IDs, source mapping, dependencies, links and public-content checks. No Sanbao implementation or runtime acceptance tests executed.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "validator-negative-controls",
+      "command": "python3 -I scripts/test_validate.py",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\n----------------------------------------------------------------------\nRan 13 tests in 0.579s\n\n\u001b[32mOK\u001b[0m\n"
+    }
+  ],
+  "boundary": "Documentation-only checks. 13 unit tests validate the document checker, not Sanbao product behavior."
+}

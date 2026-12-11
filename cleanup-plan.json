@@ -1,0 +1,1086 @@
+{
+  "schema": "sageos.evo.cleanup.v1",
+  "policy": "No deletion before source mapping, local recovery archive and verified commit/push. Fail on changed inventory. No credentials, Monid or .lody deletion.",
+  "remove_after_verification": [
+    {
+      "path": "SageOS-扩展架构-前后端方案-spec-ticket-v2-20261211.zip",
+      "kind": "file",
+      "reason": "superseded or duplicate Sage handoff; unique requirements and historical evidence mapped into unified repository",
+      "file_count": 1,
+      "bytes": 60252,
+      "inventory": [
+        {
+          "relative": "SageOS-扩展架构-前后端方案-spec-ticket-v2-20261211.zip",
+          "size": 60252,
+          "sha256": "5e9c0018581738c971da28f1be6a6dd9d858d6b37797a6d48ac3e0b44955b1a6"
+        }
+      ],
+      "action": "archive outside project; remove only after matching inventory and verified remote push"
+    },
+    {
+      "path": "execution-seam-check.result.json",
+      "kind": "file",
+      "reason": "superseded or duplicate Sage handoff; unique requirements and historical evidence mapped into unified repository",
+      "file_count": 1,
+      "bytes": 2107,
+      "inventory": [
+        {
+          "relative": "execution-seam-check.result.json",
+          "size": 2107,
+          "sha256": "446b5784054d4d5e290a460391347f762a4d6129221bdbba150ff907547a47f5"
+        }
+      ],
+      "action": "archive outside project; remove only after matching inventory and verified remote push"
+    },
+    {
+      "path": "todo.md",
+      "kind": "file",
+      "reason": "superseded or duplicate Sage handoff; unique requirements and historical evidence mapped into unified repository",
+      "file_count": 1,
+      "bytes": 1272,
+      "inventory": [
+        {
+          "relative": "todo.md",
+          "size": 1272,
+          "sha256": "0b092c866cf7f4b0de128f277836541f949817eacfc392e41c951392ae7bacca"
+        }
+      ],
+      "action": "archive outside project; remove only after matching inventory and verified remote push"
+    },
+    {
+      "path": "execution-seam-check.mjs",
+      "kind": "file",
+      "reason": "superseded or duplicate Sage handoff; unique requirements and historical evidence mapped into unified repository",
+      "file_count": 1,
+      "bytes": 11323,
+      "inventory": [
+        {
+          "relative": "execution-seam-check.mjs",
+          "size": 11323,
+          "sha256": "3a6594352f5ee7ffe9d8e5be923c56909fab2c507cbf45be92056c52590879c3"
+        }
+      ],
+      "action": "archive outside project; remove only after matching inventory and verified remote push"
+    },
+    {
+      "path": "Sage-扩展层-完整方案与前端交接包-v2-20261210.zip",
+      "kind": "file",
+      "reason": "superseded or duplicate Sage handoff; unique requirements and historical evidence mapped into unified repository",
+      "file_count": 1,
+      "bytes": 306793,
+      "inventory": [
+        {
+          "relative": "Sage-扩展层-完整方案与前端交接包-v2-20261210.zip",
+          "size": 306793,
+          "sha256": "4d1cc4208ae9c8e7516234d81d518dc9f1bd885fe496782f06ee17be406e7b59"
+        }
+      ],
+      "action": "archive outside project; remove only after matching inventory and verified remote push"
+    },
+    {
+      "path": "execution-seam-feasibility.md",
+      "kind": "file",
+      "reason": "superseded or duplicate Sage handoff; unique requirements and historical evidence mapped into unified repository",
+      "file_count": 1,
+      "bytes": 8438,
+      "inventory": [
+        {
+          "relative": "execution-seam-feasibility.md",
+          "size": 8438,
+          "sha256": "a3290cdfa1c863be6d8113deb306df9533e126ac51b83d7f49fbd4453f4a0c69"
+        }
+      ],
+      "action": "archive outside project; remove only after matching inventory and verified remote push"
+    },
+    {
+      "path": "Sage-扩展层-方案与执行交接包-20261210.zip",
+      "kind": "file",
+      "reason": "superseded or duplicate Sage handoff; unique requirements and historical evidence mapped into unified repository",
+      "file_count": 1,
+      "bytes": 266322,
+      "inventory": [
+        {
+          "relative": "Sage-扩展层-方案与执行交接包-20261210.zip",
+          "size": 266322,
+          "sha256": "09a59c9f569d059c4ac4deff880df7e9d88c7b2576911a2380912e937ebea0ef"
+        }
+      ],
+      "action": "archive outside project; remove only after matching inventory and verified remote push"
+    },
+    {
+      "path": "sage-extension-handoff-20261210.cVLf1L",
+      "kind": "directory",
+      "reason": "superseded or duplicate Sage handoff; unique requirements and historical evidence mapped into unified repository",
+      "file_count": 43,
+      "bytes": 1064038,
+      "inventory": [
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/01-architecture-proposal.md",
+          "size": 16442,
+          "sha256": "54946d1bba595bb83557ea8beb6890437ee18d2f65d8020d98ee807bc6120d63"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/02-to-spec.md",
+          "size": 30560,
+          "sha256": "e42f74c68d01e0266e7f69497d0e9e4da318a68a421de7b2e4bede55dc711b4c"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/03-to-ticket.md",
+          "size": 25720,
+          "sha256": "ea719921ad311f84dbb3a78e5d226a4fa31021990189ff79f886086765ecd533"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/04-adr-drafts.md",
+          "size": 12162,
+          "sha256": "827a8264d3e5184a08665a4354620e886b056adb7a7180980e81d7c3044b956f"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/05-evidence-and-verification.md",
+          "size": 10230,
+          "sha256": "63a1981e537b843e830b1848142f7af09ae274573ce6b8b888453e3a3f542867"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/06-executor-brief.md",
+          "size": 3058,
+          "sha256": "c526fa2ae4079dd5ddd6e38bb7024debee8053442dc5644d11c27a1c7126534e"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/07-review-and-revisions.md",
+          "size": 2623,
+          "sha256": "cc7a228f4c7e87c895badbb036f8949f9a94e7b3cb4fa59b680171e07354a3a5"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/README.md",
+          "size": 4841,
+          "sha256": "075f6b6225f66fb2c435eb8e2bf4fe12eb6712104fac080743cf5a4e5d415ecc"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/evidence/execution-seam-feasibility.md",
+          "size": 8438,
+          "sha256": "a3290cdfa1c863be6d8113deb306df9533e126ac51b83d7f49fbd4453f4a0c69"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/evidence/host-integration/README.md",
+          "size": 2395,
+          "sha256": "dd8c30c5089d3d9c6714e3fa575001291d6a15aaafd1341b88ca8a97bd1fd500"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/evidence/host-integration/boot-probe.mjs",
+          "size": 2125,
+          "sha256": "b7afd72c62fd5a9ef60c879494e7924bb3c416f549a042086744e462b0513119"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/evidence/host-integration/build-trial.mjs",
+          "size": 1206,
+          "sha256": "78d6e836ba99f66e84be61148103eabb14006a9750db0eb1372a983c364d71b8"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/evidence/host-integration/integration-results.json",
+          "size": 148978,
+          "sha256": "7e84b2abbaf7a464310aabaf5d992ae2047e6c6d8c879d70e000838c0cf3fdbd"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/evidence/host-integration/package-lock.json",
+          "size": 44585,
+          "sha256": "d3cee893cf2380a24172cc8075c42d1c13f31c2cb2569818ba9d91ee21dc410e"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/evidence/host-integration/package.json",
+          "size": 1321,
+          "sha256": "d3264f446826dcc12f59774e2e409ec268acb61da27066f79eff3c7ec3d30e58"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/evidence/host-integration/product-bridge.mjs",
+          "size": 126627,
+          "sha256": "f5705a846f4861b05875bc2df66e989cbd29c27ca1f7519554c2a54877d35612"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/evidence/host-integration/product-source.XitmMN/src/base/probe-log.ts",
+          "size": 2721,
+          "sha256": "cd1cd9597f8cbf5503da602013dd6249ef7bb9c9fd0a67dd98a866ff6987eac6"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/evidence/host-integration/product-source.XitmMN/src/base/record.ts",
+          "size": 1418,
+          "sha256": "6cd1e37d46a08f73bc34d2f943b8133dcbad84d76fd3f6dedcb15c17faacac49"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/evidence/host-integration/product-source.XitmMN/src/host/bridge-endpoints.ts",
+          "size": 158367,
+          "sha256": "b8f0ed84f276bc7077e7c5f043ed3ce3f99edf69e892f62289bb0e6626427e8a"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/evidence/host-integration/product-source.XitmMN/src/protocol.ts",
+          "size": 34645,
+          "sha256": "a8fe7d89269c09cf39ee1eef3c83fbe34033e5ab4011bf992ac7c25d9de7c97e"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/evidence/host-integration/provenance.json",
+          "size": 590,
+          "sha256": "e2983f42e08530edc1d284bd644e22cca174174cd7e246cf2239ee08abfb3d9b"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/evidence/host-integration/run-trial.mjs",
+          "size": 10939,
+          "sha256": "46f19591ab0d17765f303bafa10eb608207361f0b64487e86df51cd23fc696e7"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/evidence/host-integration/session-commands.mjs",
+          "size": 28578,
+          "sha256": "8ff444d8306f9310a39a84f671eeaa38fc7714ddabb87c31a53418b193abfb37"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/evidence/host-integration/trial-host.mjs",
+          "size": 12871,
+          "sha256": "627a13e40ddca15e4cc7a840b3a37f8455aa0eda400403aebd3ca20e4f343066"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/evidence/pin-source/README.md",
+          "size": 712,
+          "sha256": "1e4f914b6b3bc0c670d4310c97ecc49735d5569b472c349d6006cb9f5a1820ed"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/evidence/pin-source/dsh-agent/runtime-types.ts",
+          "size": 21353,
+          "sha256": "2efd41d7b0e1c52d3b1cada23c4af63d9f6cd58f62812bdc9147bbfb282e3203"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/evidence/pin-source/dsh-agent-loop/agent.ts",
+          "size": 31225,
+          "sha256": "6fa6bd4c0ab2aaea988b92a3fd079fa38271f4b8065ec325a6ab09ec93eb13c8"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/evidence/pin-source/dsh-agent-loop/inbox.ts",
+          "size": 8873,
+          "sha256": "336e10096a4899cdbef71e68da6896c5ed84c17a95c56729d17b8ba607bac1ca"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/evidence/pin-source/dsh-api-session-controller/commands.ts",
+          "size": 26009,
+          "sha256": "d387517e345d444e2ebf15c1af0c74e0ac59b55774cbebfba03f4037946b185a"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/evidence/pin-source/dsh-api-session-controller/index.ts",
+          "size": 28560,
+          "sha256": "595a02cfeca055a498aa70cce949c648d0ce840a8bcdce01eb4bc65d692a79e8"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/evidence/pin-source/dsh-skill/index.ts",
+          "size": 35965,
+          "sha256": "af4fad67fb086c3f5c93aed4604830718b4535e7e59a60d680404b07ea08477c"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/evidence/pin-source/dsh-subagent/manager.ts",
+          "size": 59245,
+          "sha256": "8488f36b734c946fdc577c6542205ab7c68f82df413e607427108060393532a5"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/evidence/pin-source/dsh-tool-executor-ptc/ptc.ts",
+          "size": 39415,
+          "sha256": "7a94324b697df1c8dfac780b3e4191994ec1595fc92417779159d58e1ef6ca0d"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/evidence/pin-source/dsh-tool-skill/index.ts",
+          "size": 19982,
+          "sha256": "ef4ec2ef9a44d403a288db66d3473aebde2c40183a42629b1f197d8be1878c4a"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/evidence/pin-source/dsh-tools/index.ts",
+          "size": 18334,
+          "sha256": "5d95d7f47781ba001a0116feb61a87bf436f2ca587c01fb4ce517258710b7537"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/evidence/pin-source/dsh-tools/pipeline.ts",
+          "size": 35112,
+          "sha256": "498d6ca07667c545d38498cb9ddad77a4a49b8a8df24e8735d4da44e12130387"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/evidence/source-check/README.md",
+          "size": 1012,
+          "sha256": "5cfbf577f0735a64d592e21f7c6b06f87c8728e8e063168f3f781825bce644e8"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/evidence/source-check/execution-seam-check.mjs",
+          "size": 11323,
+          "sha256": "3a6594352f5ee7ffe9d8e5be923c56909fab2c507cbf45be92056c52590879c3"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/evidence/source-check/execution-seam-check.result.json",
+          "size": 2107,
+          "sha256": "446b5784054d4d5e290a460391347f762a4d6129221bdbba150ff907547a47f5"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/manifest.sha256.json",
+          "size": 7246,
+          "sha256": "36ca9cb6f3c58e677da894effb5c30fb1fea1b31501e1b11d9035ab2215ae9c6"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/traceability.json",
+          "size": 17655,
+          "sha256": "4b56bccc27f9ee8ee2b05e62ed1015cd54b909515671da7382a3a28c43762cdb"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/validate-handoff.py",
+          "size": 8093,
+          "sha256": "5898efa7bace0da291da68d63e5d0679c22ed3d22cacfba8385aff208f90456b"
+        },
+        {
+          "relative": "sage-extension-handoff-20261210.cVLf1L/validation-result.json",
+          "size": 377,
+          "sha256": "7c385b33cc3bdb492f614d01ff52e7b1f001f4c60b0d7889d583598ae13b85de"
+        }
+      ],
+      "action": "archive outside project; remove only after matching inventory and verified remote push"
+    },
+    {
+      "path": "sage-backend-extension-handoff-20261211",
+      "kind": "directory",
+      "reason": "superseded or duplicate Sage handoff; unique requirements and historical evidence mapped into unified repository",
+      "file_count": 8,
+      "bytes": 23541,
+      "inventory": [
+        {
+          "relative": "sage-backend-extension-handoff-20261211/01-backend-architecture-proposal.md",
+          "size": 2357,
+          "sha256": "56e49339727713388edce85c5478c12380448349871d97c7af51b24118d9b635"
+        },
+        {
+          "relative": "sage-backend-extension-handoff-20261211/02-backend-to-spec.md",
+          "size": 2858,
+          "sha256": "5adbe2774f4411e1433dcb7586aaa628c93d2061b566ab90cad810c8910b78c7"
+        },
+        {
+          "relative": "sage-backend-extension-handoff-20261211/03-backend-to-ticket.md",
+          "size": 3576,
+          "sha256": "4137c2a555b10413a5bfecce077f5822f9b2760a6947aea3c4c546327c645c8f"
+        },
+        {
+          "relative": "sage-backend-extension-handoff-20261211/README.md",
+          "size": 1277,
+          "sha256": "ae7f9dc785c34700a69eb02a4bc2063c2875216393b9dc9bd1aff1755e0edc66"
+        },
+        {
+          "relative": "sage-backend-extension-handoff-20261211/iconv_test.py",
+          "size": 568,
+          "sha256": "cb635df98cc8e3091733e7930304e43bf9d862b6aa563da40027406dd0153373"
+        },
+        {
+          "relative": "sage-backend-extension-handoff-20261211/manifest.json",
+          "size": 326,
+          "sha256": "4923ea2c0ffcb5da69d12a2c198f84fcf88113d8235dc8a6f9cd560544a75a4c"
+        },
+        {
+          "relative": "sage-backend-extension-handoff-20261211/manifest.sha256.json",
+          "size": 453,
+          "sha256": "a5e0845bbe0ddfb4cd3ab15cfa61163af2d1da9af162bb64fb686d0526185e85"
+        },
+        {
+          "relative": "sage-backend-extension-handoff-20261211/sage-backend-extension-handoff-v1-20261211.zip",
+          "size": 12126,
+          "sha256": "b9eff01e80228eeccd0ea9ba57a38d2067172b58301a2da79c9fcf0a32900e7d"
+        }
+      ],
+      "action": "archive outside project; remove only after matching inventory and verified remote push"
+    },
+    {
+      "path": "Sage-前端UIUX增量盘点与模块Prompt-20261210.md",
+      "kind": "file",
+      "reason": "superseded or duplicate Sage handoff; unique requirements and historical evidence mapped into unified repository",
+      "file_count": 1,
+      "bytes": 33407,
+      "inventory": [
+        {
+          "relative": "Sage-前端UIUX增量盘点与模块Prompt-20261210.md",
+          "size": 33407,
+          "sha256": "28896a445a25c482bade878dd3e8de98446a5edcc040ed156228cd96aa747341"
+        }
+      ],
+      "action": "archive outside project; remove only after matching inventory and verified remote push"
+    },
+    {
+      "path": "sage-extension-handoff-uiux-20261210.anG7O1",
+      "kind": "directory",
+      "reason": "superseded or duplicate Sage handoff; unique requirements and historical evidence mapped into unified repository",
+      "file_count": 48,
+      "bytes": 1184521,
+      "inventory": [
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/01-architecture-proposal.md",
+          "size": 17565,
+          "sha256": "549567cf283e6e5144e1b0d73c374fd28c8085c5044befe57e03d18d1afdfd61"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/02-to-spec.md",
+          "size": 49957,
+          "sha256": "a6911d6a674817ea6c06f75478cd0718490ab5c02c08f58e9697e285cbee90d0"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/03-to-ticket.md",
+          "size": 45875,
+          "sha256": "ead62fd11be1472e00b0408a5ed131e960bd10f38c6070f81e1604d110876998"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/04-adr-drafts.md",
+          "size": 12763,
+          "sha256": "1dbb61d347f47b82f64cc58c3f95d91d448874e8bb43d1b4c799d1cc086b4c81"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/05-evidence-and-verification.md",
+          "size": 10230,
+          "sha256": "63a1981e537b843e830b1848142f7af09ae274573ce6b8b888453e3a3f542867"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/06-executor-brief.md",
+          "size": 5080,
+          "sha256": "3e66916572aeaf9f7de06828dd6bad060f9ae7a1d99b6361afe49cdd93e5177e"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/07-review-and-revisions.md",
+          "size": 2623,
+          "sha256": "cc7a228f4c7e87c895badbb036f8949f9a94e7b3cb4fa59b680171e07354a3a5"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/08-frontend-uiux-prompts.md",
+          "size": 34701,
+          "sha256": "6c3660bad7dad4f0d7f727a051db54f645e430a387ff7b193014b3839249bd9a"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/09-uiux-change-log.md",
+          "size": 3757,
+          "sha256": "e980a8cff681b86fccd5fc8c10bab277d851f5efbe86e9d873b32e966bc53672"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/10-uiux-review-and-revisions.md",
+          "size": 2453,
+          "sha256": "e69cba3611bbc43fc238e813db280af9317b7a197a344553c517d301b0fc7a67"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/README.md",
+          "size": 6826,
+          "sha256": "d70b22fdd3901e9eb1787339982011a816b5c86041fe3300d92fbf72755dc625"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/evidence/execution-seam-feasibility.md",
+          "size": 8438,
+          "sha256": "a3290cdfa1c863be6d8113deb306df9533e126ac51b83d7f49fbd4453f4a0c69"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/evidence/host-integration/README.md",
+          "size": 2395,
+          "sha256": "dd8c30c5089d3d9c6714e3fa575001291d6a15aaafd1341b88ca8a97bd1fd500"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/evidence/host-integration/boot-probe.mjs",
+          "size": 2125,
+          "sha256": "b7afd72c62fd5a9ef60c879494e7924bb3c416f549a042086744e462b0513119"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/evidence/host-integration/build-trial.mjs",
+          "size": 1206,
+          "sha256": "78d6e836ba99f66e84be61148103eabb14006a9750db0eb1372a983c364d71b8"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/evidence/host-integration/integration-results.json",
+          "size": 148978,
+          "sha256": "7e84b2abbaf7a464310aabaf5d992ae2047e6c6d8c879d70e000838c0cf3fdbd"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/evidence/host-integration/package-lock.json",
+          "size": 44585,
+          "sha256": "d3cee893cf2380a24172cc8075c42d1c13f31c2cb2569818ba9d91ee21dc410e"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/evidence/host-integration/package.json",
+          "size": 1321,
+          "sha256": "d3264f446826dcc12f59774e2e409ec268acb61da27066f79eff3c7ec3d30e58"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/evidence/host-integration/product-bridge.mjs",
+          "size": 126627,
+          "sha256": "f5705a846f4861b05875bc2df66e989cbd29c27ca1f7519554c2a54877d35612"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/evidence/host-integration/product-source.XitmMN/src/base/probe-log.ts",
+          "size": 2721,
+          "sha256": "cd1cd9597f8cbf5503da602013dd6249ef7bb9c9fd0a67dd98a866ff6987eac6"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/evidence/host-integration/product-source.XitmMN/src/base/record.ts",
+          "size": 1418,
+          "sha256": "6cd1e37d46a08f73bc34d2f943b8133dcbad84d76fd3f6dedcb15c17faacac49"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/evidence/host-integration/product-source.XitmMN/src/host/bridge-endpoints.ts",
+          "size": 158367,
+          "sha256": "b8f0ed84f276bc7077e7c5f043ed3ce3f99edf69e892f62289bb0e6626427e8a"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/evidence/host-integration/product-source.XitmMN/src/protocol.ts",
+          "size": 34645,
+          "sha256": "a8fe7d89269c09cf39ee1eef3c83fbe34033e5ab4011bf992ac7c25d9de7c97e"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/evidence/host-integration/provenance.json",
+          "size": 590,
+          "sha256": "e2983f42e08530edc1d284bd644e22cca174174cd7e246cf2239ee08abfb3d9b"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/evidence/host-integration/run-trial.mjs",
+          "size": 10939,
+          "sha256": "46f19591ab0d17765f303bafa10eb608207361f0b64487e86df51cd23fc696e7"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/evidence/host-integration/session-commands.mjs",
+          "size": 28578,
+          "sha256": "8ff444d8306f9310a39a84f671eeaa38fc7714ddabb87c31a53418b193abfb37"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/evidence/host-integration/trial-host.mjs",
+          "size": 12871,
+          "sha256": "627a13e40ddca15e4cc7a840b3a37f8455aa0eda400403aebd3ca20e4f343066"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/evidence/pin-source/README.md",
+          "size": 712,
+          "sha256": "1e4f914b6b3bc0c670d4310c97ecc49735d5569b472c349d6006cb9f5a1820ed"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/evidence/pin-source/dsh-agent/runtime-types.ts",
+          "size": 21353,
+          "sha256": "2efd41d7b0e1c52d3b1cada23c4af63d9f6cd58f62812bdc9147bbfb282e3203"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/evidence/pin-source/dsh-agent-loop/agent.ts",
+          "size": 31225,
+          "sha256": "6fa6bd4c0ab2aaea988b92a3fd079fa38271f4b8065ec325a6ab09ec93eb13c8"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/evidence/pin-source/dsh-agent-loop/inbox.ts",
+          "size": 8873,
+          "sha256": "336e10096a4899cdbef71e68da6896c5ed84c17a95c56729d17b8ba607bac1ca"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/evidence/pin-source/dsh-api-session-controller/commands.ts",
+          "size": 26009,
+          "sha256": "d387517e345d444e2ebf15c1af0c74e0ac59b55774cbebfba03f4037946b185a"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/evidence/pin-source/dsh-api-session-controller/index.ts",
+          "size": 28560,
+          "sha256": "595a02cfeca055a498aa70cce949c648d0ce840a8bcdce01eb4bc65d692a79e8"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/evidence/pin-source/dsh-skill/index.ts",
+          "size": 35965,
+          "sha256": "af4fad67fb086c3f5c93aed4604830718b4535e7e59a60d680404b07ea08477c"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/evidence/pin-source/dsh-subagent/manager.ts",
+          "size": 59245,
+          "sha256": "8488f36b734c946fdc577c6542205ab7c68f82df413e607427108060393532a5"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/evidence/pin-source/dsh-tool-executor-ptc/ptc.ts",
+          "size": 39415,
+          "sha256": "7a94324b697df1c8dfac780b3e4191994ec1595fc92417779159d58e1ef6ca0d"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/evidence/pin-source/dsh-tool-skill/index.ts",
+          "size": 19982,
+          "sha256": "ef4ec2ef9a44d403a288db66d3473aebde2c40183a42629b1f197d8be1878c4a"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/evidence/pin-source/dsh-tools/index.ts",
+          "size": 18334,
+          "sha256": "5d95d7f47781ba001a0116feb61a87bf436f2ca587c01fb4ce517258710b7537"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/evidence/pin-source/dsh-tools/pipeline.ts",
+          "size": 35112,
+          "sha256": "498d6ca07667c545d38498cb9ddad77a4a49b8a8df24e8735d4da44e12130387"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/evidence/source-check/README.md",
+          "size": 1012,
+          "sha256": "5cfbf577f0735a64d592e21f7c6b06f87c8728e8e063168f3f781825bce644e8"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/evidence/source-check/execution-seam-check.mjs",
+          "size": 11323,
+          "sha256": "3a6594352f5ee7ffe9d8e5be923c56909fab2c507cbf45be92056c52590879c3"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/evidence/source-check/execution-seam-check.result.json",
+          "size": 2107,
+          "sha256": "446b5784054d4d5e290a460391347f762a4d6129221bdbba150ff907547a47f5"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/frontend-repository-paths.json",
+          "size": 4061,
+          "sha256": "4da0e97add3d8ceb2b0e4685c18caf1fdc8ce101fd234e3d3384481fc09763c0"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/manifest.sha256.json",
+          "size": 8050,
+          "sha256": "73de543627adf16531ef29c62fa80f674d6c53f4c5a21c4716ef7ca7aee23be3"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/refresh-handoff.py",
+          "size": 4539,
+          "sha256": "de36b822fb52545bc259279a454cdb779d55c54c7886ace2f326f24c909a2776"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/traceability.json",
+          "size": 39103,
+          "sha256": "04bb4bb8322caef519e3b9724f6cf5eae21dbe09b826f5726a12f47c9c5daa29"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/validate-handoff.py",
+          "size": 11388,
+          "sha256": "c551a498379bfd5a42312cf471a681c7b52fbb9e88cd03a1a9d6fc2c2474bbdf"
+        },
+        {
+          "relative": "sage-extension-handoff-uiux-20261210.anG7O1/validation-result.json",
+          "size": 519,
+          "sha256": "408b1b34387192380e2c7560ec1873fed2c4591503aadbbf1545114d07cbb8a1"
+        }
+      ],
+      "action": "archive outside project; remove only after matching inventory and verified remote push"
+    },
+    {
+      "path": "sage-extension-unzip",
+      "kind": "directory",
+      "reason": "superseded or duplicate Sage handoff; unique requirements and historical evidence mapped into unified repository",
+      "file_count": 43,
+      "bytes": 1064038,
+      "inventory": [
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/01-architecture-proposal.md",
+          "size": 16442,
+          "sha256": "54946d1bba595bb83557ea8beb6890437ee18d2f65d8020d98ee807bc6120d63"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/02-to-spec.md",
+          "size": 30560,
+          "sha256": "e42f74c68d01e0266e7f69497d0e9e4da318a68a421de7b2e4bede55dc711b4c"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/03-to-ticket.md",
+          "size": 25720,
+          "sha256": "ea719921ad311f84dbb3a78e5d226a4fa31021990189ff79f886086765ecd533"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/04-adr-drafts.md",
+          "size": 12162,
+          "sha256": "827a8264d3e5184a08665a4354620e886b056adb7a7180980e81d7c3044b956f"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/05-evidence-and-verification.md",
+          "size": 10230,
+          "sha256": "63a1981e537b843e830b1848142f7af09ae274573ce6b8b888453e3a3f542867"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/06-executor-brief.md",
+          "size": 3058,
+          "sha256": "c526fa2ae4079dd5ddd6e38bb7024debee8053442dc5644d11c27a1c7126534e"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/07-review-and-revisions.md",
+          "size": 2623,
+          "sha256": "cc7a228f4c7e87c895badbb036f8949f9a94e7b3cb4fa59b680171e07354a3a5"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/README.md",
+          "size": 4841,
+          "sha256": "075f6b6225f66fb2c435eb8e2bf4fe12eb6712104fac080743cf5a4e5d415ecc"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/evidence/execution-seam-feasibility.md",
+          "size": 8438,
+          "sha256": "a3290cdfa1c863be6d8113deb306df9533e126ac51b83d7f49fbd4453f4a0c69"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/evidence/host-integration/README.md",
+          "size": 2395,
+          "sha256": "dd8c30c5089d3d9c6714e3fa575001291d6a15aaafd1341b88ca8a97bd1fd500"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/evidence/host-integration/boot-probe.mjs",
+          "size": 2125,
+          "sha256": "b7afd72c62fd5a9ef60c879494e7924bb3c416f549a042086744e462b0513119"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/evidence/host-integration/build-trial.mjs",
+          "size": 1206,
+          "sha256": "78d6e836ba99f66e84be61148103eabb14006a9750db0eb1372a983c364d71b8"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/evidence/host-integration/integration-results.json",
+          "size": 148978,
+          "sha256": "7e84b2abbaf7a464310aabaf5d992ae2047e6c6d8c879d70e000838c0cf3fdbd"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/evidence/host-integration/package-lock.json",
+          "size": 44585,
+          "sha256": "d3cee893cf2380a24172cc8075c42d1c13f31c2cb2569818ba9d91ee21dc410e"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/evidence/host-integration/package.json",
+          "size": 1321,
+          "sha256": "d3264f446826dcc12f59774e2e409ec268acb61da27066f79eff3c7ec3d30e58"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/evidence/host-integration/product-bridge.mjs",
+          "size": 126627,
+          "sha256": "f5705a846f4861b05875bc2df66e989cbd29c27ca1f7519554c2a54877d35612"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/evidence/host-integration/product-source.XitmMN/src/base/probe-log.ts",
+          "size": 2721,
+          "sha256": "cd1cd9597f8cbf5503da602013dd6249ef7bb9c9fd0a67dd98a866ff6987eac6"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/evidence/host-integration/product-source.XitmMN/src/base/record.ts",
+          "size": 1418,
+          "sha256": "6cd1e37d46a08f73bc34d2f943b8133dcbad84d76fd3f6dedcb15c17faacac49"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/evidence/host-integration/product-source.XitmMN/src/host/bridge-endpoints.ts",
+          "size": 158367,
+          "sha256": "b8f0ed84f276bc7077e7c5f043ed3ce3f99edf69e892f62289bb0e6626427e8a"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/evidence/host-integration/product-source.XitmMN/src/protocol.ts",
+          "size": 34645,
+          "sha256": "a8fe7d89269c09cf39ee1eef3c83fbe34033e5ab4011bf992ac7c25d9de7c97e"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/evidence/host-integration/provenance.json",
+          "size": 590,
+          "sha256": "e2983f42e08530edc1d284bd644e22cca174174cd7e246cf2239ee08abfb3d9b"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/evidence/host-integration/run-trial.mjs",
+          "size": 10939,
+          "sha256": "46f19591ab0d17765f303bafa10eb608207361f0b64487e86df51cd23fc696e7"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/evidence/host-integration/session-commands.mjs",
+          "size": 28578,
+          "sha256": "8ff444d8306f9310a39a84f671eeaa38fc7714ddabb87c31a53418b193abfb37"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/evidence/host-integration/trial-host.mjs",
+          "size": 12871,
+          "sha256": "627a13e40ddca15e4cc7a840b3a37f8455aa0eda400403aebd3ca20e4f343066"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/evidence/pin-source/README.md",
+          "size": 712,
+          "sha256": "1e4f914b6b3bc0c670d4310c97ecc49735d5569b472c349d6006cb9f5a1820ed"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/evidence/pin-source/dsh-agent/runtime-types.ts",
+          "size": 21353,
+          "sha256": "2efd41d7b0e1c52d3b1cada23c4af63d9f6cd58f62812bdc9147bbfb282e3203"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/evidence/pin-source/dsh-agent-loop/agent.ts",
+          "size": 31225,
+          "sha256": "6fa6bd4c0ab2aaea988b92a3fd079fa38271f4b8065ec325a6ab09ec93eb13c8"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/evidence/pin-source/dsh-agent-loop/inbox.ts",
+          "size": 8873,
+          "sha256": "336e10096a4899cdbef71e68da6896c5ed84c17a95c56729d17b8ba607bac1ca"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/evidence/pin-source/dsh-api-session-controller/commands.ts",
+          "size": 26009,
+          "sha256": "d387517e345d444e2ebf15c1af0c74e0ac59b55774cbebfba03f4037946b185a"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/evidence/pin-source/dsh-api-session-controller/index.ts",
+          "size": 28560,
+          "sha256": "595a02cfeca055a498aa70cce949c648d0ce840a8bcdce01eb4bc65d692a79e8"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/evidence/pin-source/dsh-skill/index.ts",
+          "size": 35965,
+          "sha256": "af4fad67fb086c3f5c93aed4604830718b4535e7e59a60d680404b07ea08477c"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/evidence/pin-source/dsh-subagent/manager.ts",
+          "size": 59245,
+          "sha256": "8488f36b734c946fdc577c6542205ab7c68f82df413e607427108060393532a5"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/evidence/pin-source/dsh-tool-executor-ptc/ptc.ts",
+          "size": 39415,
+          "sha256": "7a94324b697df1c8dfac780b3e4191994ec1595fc92417779159d58e1ef6ca0d"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/evidence/pin-source/dsh-tool-skill/index.ts",
+          "size": 19982,
+          "sha256": "ef4ec2ef9a44d403a288db66d3473aebde2c40183a42629b1f197d8be1878c4a"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/evidence/pin-source/dsh-tools/index.ts",
+          "size": 18334,
+          "sha256": "5d95d7f47781ba001a0116feb61a87bf436f2ca587c01fb4ce517258710b7537"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/evidence/pin-source/dsh-tools/pipeline.ts",
+          "size": 35112,
+          "sha256": "498d6ca07667c545d38498cb9ddad77a4a49b8a8df24e8735d4da44e12130387"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/evidence/source-check/README.md",
+          "size": 1012,
+          "sha256": "5cfbf577f0735a64d592e21f7c6b06f87c8728e8e063168f3f781825bce644e8"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/evidence/source-check/execution-seam-check.mjs",
+          "size": 11323,
+          "sha256": "3a6594352f5ee7ffe9d8e5be923c56909fab2c507cbf45be92056c52590879c3"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/evidence/source-check/execution-seam-check.result.json",
+          "size": 2107,
+          "sha256": "446b5784054d4d5e290a460391347f762a4d6129221bdbba150ff907547a47f5"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/manifest.sha256.json",
+          "size": 7246,
+          "sha256": "36ca9cb6f3c58e677da894effb5c30fb1fea1b31501e1b11d9035ab2215ae9c6"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/traceability.json",
+          "size": 17655,
+          "sha256": "4b56bccc27f9ee8ee2b05e62ed1015cd54b909515671da7382a3a28c43762cdb"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/validate-handoff.py",
+          "size": 8093,
+          "sha256": "5898efa7bace0da291da68d63e5d0679c22ed3d22cacfba8385aff208f90456b"
+        },
+        {
+          "relative": "sage-extension-unzip/Sage-扩展层交接包/validation-result.json",
+          "size": 377,
+          "sha256": "7c385b33cc3bdb492f614d01ff52e7b1f001f4c60b0d7889d583598ae13b85de"
+        }
+      ],
+      "action": "archive outside project; remove only after matching inventory and verified remote push"
+    },
+    {
+      "path": "sage-extension-ia-handoff-v2-20261211.QCGCNn",
+      "kind": "directory",
+      "reason": "superseded or duplicate Sage handoff; unique requirements and historical evidence mapped into unified repository",
+      "file_count": 16,
+      "bytes": 133122,
+      "inventory": [
+        {
+          "relative": "sage-extension-ia-handoff-v2-20261211.QCGCNn/01-unified-architecture-proposal.md",
+          "size": 9527,
+          "sha256": "d8eab81e385b530567604df0f59b229293be3467c8ce61cb2851a52770bfbcc9"
+        },
+        {
+          "relative": "sage-extension-ia-handoff-v2-20261211.QCGCNn/02-backend-to-spec.md",
+          "size": 17459,
+          "sha256": "b9e7e4bac2d343d676d84af23feae1decac1573e0b582841edabfb3c6aa8f741"
+        },
+        {
+          "relative": "sage-extension-ia-handoff-v2-20261211.QCGCNn/03-backend-to-ticket.md",
+          "size": 10861,
+          "sha256": "9248ee3cf412cbf0163541d37109c20a8c0ff139b15e55b98a2386e5b34dcdd5"
+        },
+        {
+          "relative": "sage-extension-ia-handoff-v2-20261211.QCGCNn/04-frontend-to-spec.md",
+          "size": 12630,
+          "sha256": "123ca78d9a20b5125c51cb59a96bce809b5441509ccdcd04d4d5a33ddc8f2b53"
+        },
+        {
+          "relative": "sage-extension-ia-handoff-v2-20261211.QCGCNn/05-frontend-to-ticket.md",
+          "size": 13525,
+          "sha256": "5c9cbcab4c48e8b2405a311c4fbcb3ee7969226954401dd5d63111fb8828f086"
+        },
+        {
+          "relative": "sage-extension-ia-handoff-v2-20261211.QCGCNn/06-stitch-prompts.md",
+          "size": 8438,
+          "sha256": "77030f10be9cf02f6db224a1b4961fd7cbaf07aea96864463480741a8623b079"
+        },
+        {
+          "relative": "sage-extension-ia-handoff-v2-20261211.QCGCNn/07-migration-and-evidence.md",
+          "size": 9369,
+          "sha256": "0c7d7a87a48643ad6be26bcca4b6623be9331fd77a82aa5dd2505908f38b3459"
+        },
+        {
+          "relative": "sage-extension-ia-handoff-v2-20261211.QCGCNn/08-executor-and-acceptance.md",
+          "size": 8156,
+          "sha256": "196a6f0528788bad9cab07c618aebbddde37c55edbc7af77d6681fe48fa179f0"
+        },
+        {
+          "relative": "sage-extension-ia-handoff-v2-20261211.QCGCNn/09-review-and-changes.md",
+          "size": 3093,
+          "sha256": "55faf2b110e90c8a825432d128bf907c54cc7347c69796dc30077b26b382e153"
+        },
+        {
+          "relative": "sage-extension-ia-handoff-v2-20261211.QCGCNn/README.md",
+          "size": 4357,
+          "sha256": "20915e1da6246b16db53fc82337f08f221d4a84a1df56d86d9995d3fabf5af00"
+        },
+        {
+          "relative": "sage-extension-ia-handoff-v2-20261211.QCGCNn/manifest.json",
+          "size": 2265,
+          "sha256": "44642f8a7fbdc7b331cef7cace7e387f0d069e328deffe7974471b2bb6abc86e"
+        },
+        {
+          "relative": "sage-extension-ia-handoff-v2-20261211.QCGCNn/manifest.sha256.json",
+          "size": 1345,
+          "sha256": "0a139ed1e841e218334f35ed7cb51fe63c517d9f022861ddcd77d9c5455f070b"
+        },
+        {
+          "relative": "sage-extension-ia-handoff-v2-20261211.QCGCNn/traceability.json",
+          "size": 21056,
+          "sha256": "edd7defd90b598cc7e8d2e12c801397b9ea61cd36b04267d61cfd4ed2017f42d"
+        },
+        {
+          "relative": "sage-extension-ia-handoff-v2-20261211.QCGCNn/validate-handoff.py",
+          "size": 9262,
+          "sha256": "3eab090e250b4b037bf047693377b7657d7bd187086ae222789db1f813b36d61"
+        },
+        {
+          "relative": "sage-extension-ia-handoff-v2-20261211.QCGCNn/validation-result.json",
+          "size": 445,
+          "sha256": "1c9738a30c745ce03a791bc3f441e69fd0108323ef5f81555c4302d1a299ff71"
+        },
+        {
+          "relative": "sage-extension-ia-handoff-v2-20261211.QCGCNn/work-log.md",
+          "size": 1334,
+          "sha256": "4bf2ebb14fd3ef67f39862719ef8948547f1acbbfc341a2f14a9a389281771b9"
+        }
+      ],
+      "action": "archive outside project; remove only after matching inventory and verified remote push"
+    },
+    {
+      "path": "sage-chat-ui-handoff-20261211",
+      "kind": "directory",
+      "reason": "superseded or duplicate Sage handoff; unique requirements and historical evidence mapped into unified repository",
+      "file_count": 9,
+      "bytes": 53385,
+      "inventory": [
+        {
+          "relative": "sage-chat-ui-handoff-20261211/01-ui-presentation-proposal.md",
+          "size": 2459,
+          "sha256": "c796dc301efa3cf598e3159dfd32d53f18415be6e1083919a5366485a20dc5e5"
+        },
+        {
+          "relative": "sage-chat-ui-handoff-20261211/02-to-spec.md",
+          "size": 4757,
+          "sha256": "4df522683a9a9f0a1db559b8b066b5e1570ee35bdce3d3945a85b462ef7fac02"
+        },
+        {
+          "relative": "sage-chat-ui-handoff-20261211/03-to-ticket.md",
+          "size": 3521,
+          "sha256": "d7c0dac7c95ac924521212335064ac5d3f3dfbfaf18138330e4a4d30cab6c207"
+        },
+        {
+          "relative": "sage-chat-ui-handoff-20261211/04-uiux-prompts.md",
+          "size": 3904,
+          "sha256": "691d4fcdddf340507dde53f8e60e6398bec5c7ae02f571bec2898462a0d55c92"
+        },
+        {
+          "relative": "sage-chat-ui-handoff-20261211/README.md",
+          "size": 1598,
+          "sha256": "b528c9d15378ab7729e42fdedaf73ace38daca4f65c2a41d9944dec906bd4057"
+        },
+        {
+          "relative": "sage-chat-ui-handoff-20261211/manifest.json",
+          "size": 363,
+          "sha256": "f271663d4d2b5648a7fde47afd75680fdb1af0090b69b99de1b93c1fddc25d83"
+        },
+        {
+          "relative": "sage-chat-ui-handoff-20261211/manifest.sha256.json",
+          "size": 520,
+          "sha256": "8431dc1f0bb08e8170fbcd5ea35f605c554065cbb4e3b28f5e927dfc2598d149"
+        },
+        {
+          "relative": "sage-chat-ui-handoff-20261211/sage-chat-ui-handoff-v3-20261211.tar.gz",
+          "size": 17659,
+          "sha256": "76ef892c0ae2c07d06abb75c4a32624557056a61adc67fc4d01df71c717fbe24"
+        },
+        {
+          "relative": "sage-chat-ui-handoff-20261211/sage-chat-ui-handoff-v3-20261211.zip",
+          "size": 18604,
+          "sha256": "3b1f13815721cf1769484371a72fd5716b40fd41bff5a4c70dff05f93df3d122"
+        }
+      ],
+      "action": "archive outside project; remove only after matching inventory and verified remote push"
+    },
+    {
+      "path": "sage-frontend-extension-handoff-20261211",
+      "kind": "directory",
+      "reason": "superseded or duplicate Sage handoff; unique requirements and historical evidence mapped into unified repository",
+      "file_count": 6,
+      "bytes": 15978,
+      "inventory": [
+        {
+          "relative": "sage-frontend-extension-handoff-20261211/01-frontend-to-spec.md",
+          "size": 3735,
+          "sha256": "be6b31e66c4971914cdb43656272f18df574f7abc12902e2f991d0441c67951a"
+        },
+        {
+          "relative": "sage-frontend-extension-handoff-20261211/02-frontend-to-ticket.md",
+          "size": 3762,
+          "sha256": "4c3a1393cda1ca0e1a935648c1e21d0cf96b5a1699ca2f6a8d1e970fcb133bb8"
+        },
+        {
+          "relative": "sage-frontend-extension-handoff-20261211/README.md",
+          "size": 1223,
+          "sha256": "a4d2c81a160c031d82f6c0963abc6c83353cc91d202e65a4c8eb19082f13eebb"
+        },
+        {
+          "relative": "sage-frontend-extension-handoff-20261211/manifest.json",
+          "size": 356,
+          "sha256": "208b4b92679327551d052d1c8a90e0ed0bc832ed2078d79b2b9310656f05c2d7"
+        },
+        {
+          "relative": "sage-frontend-extension-handoff-20261211/manifest.sha256.json",
+          "size": 350,
+          "sha256": "fd9690fdec00f8f282df74ca7dc97b45fdd1ce9d54fa9699f39cc9da82950a29"
+        },
+        {
+          "relative": "sage-frontend-extension-handoff-20261211/sage-frontend-extension-handoff-v1-20261211.zip",
+          "size": 6552,
+          "sha256": "82fdf5616b1d85a5b7ecb7c8bad0567c783a30917025ffa498858c3c71998771"
+        }
+      ],
+      "action": "archive outside project; remove only after matching inventory and verified remote push"
+    },
+    {
+      "path": "host-integration.MWIKwO",
+      "kind": "research-directory",
+      "reason": "Historical observations summarized in evidence; executable instrument source retained locally outside Git because it depends on downloaded source and local trial environment",
+      "file_count": 16,
+      "action": "preserve local research; exclude dependencies/builds/third-party code from Git"
+    },
+    {
+      "path": "chat-ui-audit-20261210.Fh7R6x",
+      "kind": "research-directory",
+      "reason": "Historical observations summarized in evidence; executable instrument source retained locally outside Git because it depends on downloaded source and local trial environment",
+      "file_count": 10,
+      "action": "preserve local research; exclude dependencies/builds/third-party code from Git"
+    }
+  ],
+  "excluded_and_preserved": [
+    ".lody",
+    ".audit",
+    "monid-customer-sentiment-workspace",
+    "monid-research.9gBO6Q",
+    "monid-sentiment-20261210",
+    "host-integration.MWIKwO",
+    "chat-ui-audit-20261210.Fh7R6x"
+  ],
+  "recovery_archive": "outside repository; local-only, never published",
+  "execution": "pending"
+}

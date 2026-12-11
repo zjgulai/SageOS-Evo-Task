@@ -1,0 +1,1312 @@
+{
+  "schema": "sageos.evo.trace.v1",
+  "baseline": "69806403d178b24e13f29b2714c2fe37ace4d4a5",
+  "requirements": [
+    {
+      "id": "EVO-R001",
+      "title": "基座和共享写面",
+      "tickets": [
+        "EVO-T01",
+        "EVO-T29"
+      ]
+    },
+    {
+      "id": "EVO-R002",
+      "title": "分发单位和能力对象分离",
+      "tickets": [
+        "EVO-T01",
+        "EVO-T02"
+      ]
+    },
+    {
+      "id": "EVO-R003",
+      "title": "组织和业务归属",
+      "tickets": [
+        "EVO-T01",
+        "EVO-T05"
+      ]
+    },
+    {
+      "id": "EVO-R004",
+      "title": "包贡献与影响清单",
+      "tickets": [
+        "EVO-T02"
+      ]
+    },
+    {
+      "id": "EVO-R005",
+      "title": "连接器聚合但不混同协议",
+      "tickets": [
+        "EVO-T01",
+        "EVO-T03"
+      ]
+    },
+    {
+      "id": "EVO-R006",
+      "title": "稳定身份与凭据隔离",
+      "tickets": [
+        "EVO-T03"
+      ]
+    },
+    {
+      "id": "EVO-R007",
+      "title": "六项独立事实",
+      "tickets": [
+        "EVO-T01",
+        "EVO-T03"
+      ]
+    },
+    {
+      "id": "EVO-R008",
+      "title": "操作结果与分步骤恢复",
+      "tickets": [
+        "EVO-T10"
+      ]
+    },
+    {
+      "id": "EVO-R009",
+      "title": "扩展包运行代际",
+      "tickets": [
+        "EVO-T02"
+      ]
+    },
+    {
+      "id": "EVO-R010",
+      "title": "技能保存、发现和加载",
+      "tickets": [
+        "EVO-T04"
+      ]
+    },
+    {
+      "id": "EVO-R011",
+      "title": "可信后端组装",
+      "tickets": [
+        "EVO-T01",
+        "EVO-T06"
+      ]
+    },
+    {
+      "id": "EVO-R012",
+      "title": "主题专家、流程和开放任务",
+      "tickets": [
+        "EVO-T06"
+      ]
+    },
+    {
+      "id": "EVO-R013",
+      "title": "声明依赖与注册状态",
+      "tickets": [
+        "EVO-T04",
+        "EVO-T06",
+        "EVO-T22"
+      ]
+    },
+    {
+      "id": "EVO-R014",
+      "title": "知识沉淀层级",
+      "tickets": [
+        "EVO-T05"
+      ]
+    },
+    {
+      "id": "EVO-R015",
+      "title": "外部知识库和资料范围",
+      "tickets": [
+        "EVO-T05",
+        "EVO-T07"
+      ]
+    },
+    {
+      "id": "EVO-R016",
+      "title": "授权交集按资源类型解释",
+      "tickets": [
+        "EVO-T05",
+        "EVO-T06"
+      ]
+    },
+    {
+      "id": "EVO-R017",
+      "title": "选择意图与任务修订",
+      "tickets": [
+        "EVO-T05",
+        "EVO-T06"
+      ]
+    },
+    {
+      "id": "EVO-R018",
+      "title": "请求、步骤和执行关联",
+      "tickets": [
+        "EVO-T06"
+      ]
+    },
+    {
+      "id": "EVO-R019",
+      "title": "最终 guard 的边界",
+      "tickets": [
+        "EVO-T08"
+      ]
+    },
+    {
+      "id": "EVO-R020",
+      "title": "工具来源与受控派发",
+      "tickets": [
+        "EVO-T07",
+        "EVO-T08"
+      ]
+    },
+    {
+      "id": "EVO-R021",
+      "title": "PTC、子代理和其他入口",
+      "tickets": [
+        "EVO-T09"
+      ]
+    },
+    {
+      "id": "EVO-R022",
+      "title": "撤权与在途操作",
+      "tickets": [
+        "EVO-T08",
+        "EVO-T10"
+      ]
+    },
+    {
+      "id": "EVO-R023",
+      "title": "业务行动不是模型按钮",
+      "tickets": [
+        "EVO-T10"
+      ]
+    },
+    {
+      "id": "EVO-R024",
+      "title": "记录和内容留存",
+      "tickets": [
+        "EVO-T03",
+        "EVO-T07",
+        "EVO-T10"
+      ]
+    },
+    {
+      "id": "EVO-R025",
+      "title": "旧数据和深链迁移",
+      "tickets": [
+        "EVO-T11"
+      ]
+    },
+    {
+      "id": "EVO-R026",
+      "title": "市场和管理共用真实目录",
+      "tickets": [
+        "EVO-T02",
+        "EVO-T11"
+      ]
+    },
+    {
+      "id": "EVO-R027",
+      "title": "共享 DTO 和缺失语义",
+      "tickets": [
+        "EVO-T01",
+        "EVO-T11"
+      ]
+    },
+    {
+      "id": "EVO-R028",
+      "title": "主状态与详细事实",
+      "tickets": [
+        "EVO-T01",
+        "EVO-T11"
+      ]
+    },
+    {
+      "id": "EVO-R029",
+      "title": "分层测试和门禁",
+      "tickets": [
+        "EVO-T09",
+        "EVO-T29"
+      ]
+    },
+    {
+      "id": "EVO-R030",
+      "title": "生产与设计准入",
+      "tickets": [
+        "EVO-T29",
+        "EVO-T30"
+      ]
+    },
+    {
+      "id": "EVO-R031",
+      "title": "工作流置顶",
+      "tickets": [
+        "EVO-T17"
+      ]
+    },
+    {
+      "id": "EVO-R032",
+      "title": "资源及固定骨架",
+      "tickets": [
+        "EVO-T17"
+      ]
+    },
+    {
+      "id": "EVO-R033",
+      "title": "工作流与动态待办",
+      "tickets": [
+        "EVO-T17"
+      ]
+    },
+    {
+      "id": "EVO-R034",
+      "title": "工作流页面范围",
+      "tickets": [
+        "EVO-T17"
+      ]
+    },
+    {
+      "id": "EVO-R035",
+      "title": "导航契约同步",
+      "tickets": [
+        "EVO-T17"
+      ]
+    },
+    {
+      "id": "EVO-R036",
+      "title": "页面不等于新增系统",
+      "tickets": [
+        "EVO-T17"
+      ]
+    },
+    {
+      "id": "EVO-R037",
+      "title": "顶部分类",
+      "tickets": [
+        "EVO-T19"
+      ]
+    },
+    {
+      "id": "EVO-R038",
+      "title": "命名与 A19 迁移",
+      "tickets": [
+        "EVO-T19"
+      ]
+    },
+    {
+      "id": "EVO-R039",
+      "title": "分类边界说明",
+      "tickets": [
+        "EVO-T19"
+      ]
+    },
+    {
+      "id": "EVO-R040",
+      "title": "内置与市场扩展包",
+      "tickets": [
+        "EVO-T19"
+      ]
+    },
+    {
+      "id": "EVO-R041",
+      "title": "贡献能力段",
+      "tickets": [
+        "EVO-T19"
+      ]
+    },
+    {
+      "id": "EVO-R042",
+      "title": "停用与卸载影响",
+      "tickets": [
+        "EVO-T19"
+      ]
+    },
+    {
+      "id": "EVO-R043",
+      "title": "连接器用途筛选",
+      "tickets": [
+        "EVO-T20"
+      ]
+    },
+    {
+      "id": "EVO-R044",
+      "title": "卡片单主状态",
+      "tickets": [
+        "EVO-T20"
+      ]
+    },
+    {
+      "id": "EVO-R045",
+      "title": "连接器详情分段",
+      "tickets": [
+        "EVO-T20"
+      ]
+    },
+    {
+      "id": "EVO-R046",
+      "title": "当前配置与待生效配置",
+      "tickets": [
+        "EVO-T18",
+        "EVO-T20"
+      ]
+    },
+    {
+      "id": "EVO-R047",
+      "title": "A18b 分步反馈",
+      "tickets": [
+        "EVO-T20"
+      ]
+    },
+    {
+      "id": "EVO-R048",
+      "title": "多库关联和身份隐藏",
+      "tickets": [
+        "EVO-T20"
+      ]
+    },
+    {
+      "id": "EVO-R049",
+      "title": "技能用途与来源",
+      "tickets": [
+        "EVO-T21"
+      ]
+    },
+    {
+      "id": "EVO-R050",
+      "title": "技能依赖",
+      "tickets": [
+        "EVO-T21"
+      ]
+    },
+    {
+      "id": "EVO-R051",
+      "title": "Composer、选择、发送与队列边界",
+      "tickets": [
+        "EVO-T18",
+        "EVO-T21"
+      ]
+    },
+    {
+      "id": "EVO-R052",
+      "title": "市场安装和使用动作分开",
+      "tickets": [
+        "EVO-T19",
+        "EVO-T21"
+      ]
+    },
+    {
+      "id": "EVO-R053",
+      "title": "专家目录承接",
+      "tickets": [
+        "EVO-T22"
+      ]
+    },
+    {
+      "id": "EVO-R054",
+      "title": "专家三元组装",
+      "tickets": [
+        "EVO-T22"
+      ]
+    },
+    {
+      "id": "EVO-R055",
+      "title": "知识分类与沉淀归属",
+      "tickets": [
+        "EVO-T23"
+      ]
+    },
+    {
+      "id": "EVO-R056",
+      "title": "受控预览五态",
+      "tickets": [
+        "EVO-T18",
+        "EVO-T23"
+      ]
+    },
+    {
+      "id": "EVO-R057",
+      "title": "权限说明和作用域",
+      "tickets": [
+        "EVO-T23"
+      ]
+    },
+    {
+      "id": "EVO-R058",
+      "title": "工具目录来源与权限",
+      "tickets": [
+        "EVO-T23"
+      ]
+    },
+    {
+      "id": "EVO-R059",
+      "title": "用户文案与诊断",
+      "tickets": [
+        "EVO-T18",
+        "EVO-T28"
+      ]
+    },
+    {
+      "id": "EVO-R060",
+      "title": "2.7 工艺保护",
+      "tickets": [
+        "EVO-T30"
+      ]
+    },
+    {
+      "id": "EVO-R061",
+      "title": "生命周期通知按事实",
+      "tickets": [
+        "EVO-T18",
+        "EVO-T28"
+      ]
+    },
+    {
+      "id": "EVO-R062",
+      "title": "动作和阻塞",
+      "tickets": [
+        "EVO-T28"
+      ]
+    },
+    {
+      "id": "EVO-R063",
+      "title": "状态矩阵和历史保护",
+      "tickets": [
+        "EVO-T18",
+        "EVO-T28"
+      ]
+    },
+    {
+      "id": "EVO-R064",
+      "title": "画布和设计文档同步",
+      "tickets": [
+        "EVO-T17",
+        "EVO-T30"
+      ]
+    },
+    {
+      "id": "EVO-R065",
+      "title": "回归与无工艺回退",
+      "tickets": [
+        "EVO-T30"
+      ]
+    },
+    {
+      "id": "EVO-R066",
+      "title": "后端依赖与交付状态",
+      "tickets": [
+        "EVO-T18",
+        "EVO-T30"
+      ]
+    },
+    {
+      "id": "EVO-R067",
+      "title": "业务结论和成果优先",
+      "tickets": [
+        "EVO-T12",
+        "EVO-T24"
+      ]
+    },
+    {
+      "id": "EVO-R068",
+      "title": "完整结果标准化与传递",
+      "tickets": [
+        "EVO-T12",
+        "EVO-T24"
+      ]
+    },
+    {
+      "id": "EVO-R069",
+      "title": "可理解的未知与呈现失败",
+      "tickets": [
+        "EVO-T12",
+        "EVO-T24"
+      ]
+    },
+    {
+      "id": "EVO-R070",
+      "title": "真实业务轨迹与工具名称",
+      "tickets": [
+        "EVO-T12",
+        "EVO-T24"
+      ]
+    },
+    {
+      "id": "EVO-R071",
+      "title": "流式、settling与正式结果",
+      "tickets": [
+        "EVO-T12",
+        "EVO-T24"
+      ]
+    },
+    {
+      "id": "EVO-R072",
+      "title": "领域事件信封与唯一事实家",
+      "tickets": [
+        "EVO-T12",
+        "EVO-T24"
+      ]
+    },
+    {
+      "id": "EVO-R073",
+      "title": "稳定卡片、修订和快照",
+      "tickets": [
+        "EVO-T12",
+        "EVO-T18",
+        "EVO-T24"
+      ]
+    },
+    {
+      "id": "EVO-R074",
+      "title": "中断、取消与结果未知",
+      "tickets": [
+        "EVO-T10",
+        "EVO-T12",
+        "EVO-T24"
+      ]
+    },
+    {
+      "id": "EVO-R075",
+      "title": "多素材送审包与版本",
+      "tickets": [
+        "EVO-T12",
+        "EVO-T13",
+        "EVO-T24",
+        "EVO-T25"
+      ]
+    },
+    {
+      "id": "EVO-R076",
+      "title": "审核执行、覆盖和风险分开",
+      "tickets": [
+        "EVO-T13",
+        "EVO-T25"
+      ]
+    },
+    {
+      "id": "EVO-R077",
+      "title": "发现、位置、判断和依据",
+      "tickets": [
+        "EVO-T13",
+        "EVO-T25"
+      ]
+    },
+    {
+      "id": "EVO-R078",
+      "title": "跨素材一致性与问题归组",
+      "tickets": [
+        "EVO-T13",
+        "EVO-T25"
+      ]
+    },
+    {
+      "id": "EVO-R079",
+      "title": "用户决定、人工纠正和发布边界",
+      "tickets": [
+        "EVO-T13",
+        "EVO-T14",
+        "EVO-T25"
+      ]
+    },
+    {
+      "id": "EVO-R080",
+      "title": "精确改写和冲突",
+      "tickets": [
+        "EVO-T14",
+        "EVO-T25"
+      ]
+    },
+    {
+      "id": "EVO-R081",
+      "title": "保存、并发和撤销",
+      "tickets": [
+        "EVO-T14",
+        "EVO-T25"
+      ]
+    },
+    {
+      "id": "EVO-R082",
+      "title": "复核、问题关闭和复用",
+      "tickets": [
+        "EVO-T12",
+        "EVO-T13",
+        "EVO-T14",
+        "EVO-T25"
+      ]
+    },
+    {
+      "id": "EVO-R083",
+      "title": "审核UI状态矩阵",
+      "tickets": [
+        "EVO-T13",
+        "EVO-T25"
+      ]
+    },
+    {
+      "id": "EVO-R084",
+      "title": "指标来源、度量和假设",
+      "tickets": [
+        "EVO-T15",
+        "EVO-T26"
+      ]
+    },
+    {
+      "id": "EVO-R085",
+      "title": "缺失、零值与数据质量",
+      "tickets": [
+        "EVO-T15",
+        "EVO-T26"
+      ]
+    },
+    {
+      "id": "EVO-R086",
+      "title": "计算口径、周期和比率",
+      "tickets": [
+        "EVO-T15",
+        "EVO-T26"
+      ]
+    },
+    {
+      "id": "EVO-R087",
+      "title": "收入、广告归因和估算工具",
+      "tickets": [
+        "EVO-T15",
+        "EVO-T26"
+      ]
+    },
+    {
+      "id": "EVO-R088",
+      "title": "经营卡、页面检查和实验",
+      "tickets": [
+        "EVO-T15",
+        "EVO-T26"
+      ]
+    },
+    {
+      "id": "EVO-R089",
+      "title": "市场资料、观察和取得记录",
+      "tickets": [
+        "EVO-T16",
+        "EVO-T27"
+      ]
+    },
+    {
+      "id": "EVO-R090",
+      "title": "机会假设与证据状态",
+      "tickets": [
+        "EVO-T16",
+        "EVO-T27"
+      ]
+    },
+    {
+      "id": "EVO-R091",
+      "title": "样本单位与代表性",
+      "tickets": [
+        "EVO-T16",
+        "EVO-T27"
+      ]
+    },
+    {
+      "id": "EVO-R092",
+      "title": "可核验引用与位置",
+      "tickets": [
+        "EVO-T12",
+        "EVO-T16",
+        "EVO-T27"
+      ]
+    },
+    {
+      "id": "EVO-R093",
+      "title": "空检索、失败和无依据推演",
+      "tickets": [
+        "EVO-T16",
+        "EVO-T27"
+      ]
+    },
+    {
+      "id": "EVO-R094",
+      "title": "图表和数据表合同",
+      "tickets": [
+        "EVO-T15",
+        "EVO-T16",
+        "EVO-T26",
+        "EVO-T27"
+      ]
+    },
+    {
+      "id": "EVO-R095",
+      "title": "产物、媒体和动作安全",
+      "tickets": [
+        "EVO-T10",
+        "EVO-T12",
+        "EVO-T24",
+        "EVO-T28"
+      ]
+    },
+    {
+      "id": "EVO-R096",
+      "title": "综合回归、样例和状态验收",
+      "tickets": [
+        "EVO-T29",
+        "EVO-T30"
+      ]
+    }
+  ],
+  "tickets": [
+    {
+      "id": "EVO-T01",
+      "title": "正式对象、协议与唯一DTO合同",
+      "priority": "P0",
+      "dependencies": [],
+      "requirements": [
+        "EVO-R001",
+        "EVO-R002",
+        "EVO-R003",
+        "EVO-R005",
+        "EVO-R007",
+        "EVO-R011",
+        "EVO-R027",
+        "EVO-R028"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "EVO-T02",
+      "title": "扩展包贡献、来源与影响",
+      "priority": "P0",
+      "dependencies": [
+        "EVO-T01"
+      ],
+      "requirements": [
+        "EVO-R002",
+        "EVO-R004",
+        "EVO-R009",
+        "EVO-R026"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "EVO-T03",
+      "title": "连接身份、凭据、探测与六事实",
+      "priority": "P0",
+      "dependencies": [
+        "EVO-T01"
+      ],
+      "requirements": [
+        "EVO-R005",
+        "EVO-R006",
+        "EVO-R007",
+        "EVO-R024"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "EVO-T04",
+      "title": "技能Provider、双入口与加载",
+      "priority": "P0",
+      "dependencies": [
+        "EVO-T01",
+        "EVO-T02",
+        "EVO-T03",
+        "EVO-T05"
+      ],
+      "requirements": [
+        "EVO-R010",
+        "EVO-R013"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "EVO-T05",
+      "title": "知识归属、绑定与资料范围",
+      "priority": "P0",
+      "dependencies": [
+        "EVO-T01",
+        "EVO-T03"
+      ],
+      "requirements": [
+        "EVO-R003",
+        "EVO-R014",
+        "EVO-R015",
+        "EVO-R016",
+        "EVO-R017"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "EVO-T06",
+      "title": "可信组装、范围协议与步骤绑定",
+      "priority": "P0",
+      "dependencies": [
+        "EVO-T01",
+        "EVO-T03",
+        "EVO-T04",
+        "EVO-T05"
+      ],
+      "requirements": [
+        "EVO-R011",
+        "EVO-R012",
+        "EVO-R013",
+        "EVO-R016",
+        "EVO-R017",
+        "EVO-R018"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "EVO-T07",
+      "title": "共享查询、引用及所有召回入口",
+      "priority": "P0",
+      "dependencies": [
+        "EVO-T03",
+        "EVO-T05",
+        "EVO-T06"
+      ],
+      "requirements": [
+        "EVO-R015",
+        "EVO-R020",
+        "EVO-R024"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "EVO-T08",
+      "title": "原生最终guard、撤权和受控派发",
+      "priority": "P0",
+      "dependencies": [
+        "EVO-T06",
+        "EVO-T07"
+      ],
+      "requirements": [
+        "EVO-R019",
+        "EVO-R020",
+        "EVO-R022"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "EVO-T09",
+      "title": "PTC、子代理和旁路准入",
+      "priority": "P0",
+      "dependencies": [
+        "EVO-T08"
+      ],
+      "requirements": [
+        "EVO-R021",
+        "EVO-R029"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "EVO-T10",
+      "title": "操作幂等、恢复、生命周期与行动",
+      "priority": "P0",
+      "dependencies": [
+        "EVO-T03",
+        "EVO-T06",
+        "EVO-T08"
+      ],
+      "requirements": [
+        "EVO-R008",
+        "EVO-R022",
+        "EVO-R023",
+        "EVO-R024",
+        "EVO-R074",
+        "EVO-R095"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "EVO-T11",
+      "title": "旧数据、目录和深链迁移",
+      "priority": "P0",
+      "dependencies": [
+        "EVO-T02",
+        "EVO-T03",
+        "EVO-T04",
+        "EVO-T05",
+        "EVO-T06",
+        "EVO-T10"
+      ],
+      "requirements": [
+        "EVO-R025",
+        "EVO-R026",
+        "EVO-R027",
+        "EVO-R028"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "EVO-T12",
+      "title": "结构输出、领域事件与结果投影",
+      "priority": "P0",
+      "dependencies": [
+        "EVO-T01"
+      ],
+      "requirements": [
+        "EVO-R067",
+        "EVO-R068",
+        "EVO-R069",
+        "EVO-R070",
+        "EVO-R071",
+        "EVO-R072",
+        "EVO-R073",
+        "EVO-R074",
+        "EVO-R075",
+        "EVO-R082",
+        "EVO-R092",
+        "EVO-R095"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "EVO-T13",
+      "title": "多素材审核、发现和复核领域",
+      "priority": "P0",
+      "dependencies": [
+        "EVO-T01",
+        "EVO-T07",
+        "EVO-T12"
+      ],
+      "requirements": [
+        "EVO-R075",
+        "EVO-R076",
+        "EVO-R077",
+        "EVO-R078",
+        "EVO-R079",
+        "EVO-R082",
+        "EVO-R083"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "EVO-T14",
+      "title": "精确改写、冲突和版本保存",
+      "priority": "P0",
+      "dependencies": [
+        "EVO-T10",
+        "EVO-T12",
+        "EVO-T13"
+      ],
+      "requirements": [
+        "EVO-R079",
+        "EVO-R080",
+        "EVO-R081",
+        "EVO-R082"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "EVO-T15",
+      "title": "经营数据、计算和假设合同",
+      "priority": "P1",
+      "dependencies": [
+        "EVO-T03",
+        "EVO-T07",
+        "EVO-T12"
+      ],
+      "requirements": [
+        "EVO-R084",
+        "EVO-R085",
+        "EVO-R086",
+        "EVO-R087",
+        "EVO-R088",
+        "EVO-R094"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "EVO-T16",
+      "title": "市场资料、机会和证据合同",
+      "priority": "P1",
+      "dependencies": [
+        "EVO-T07",
+        "EVO-T12"
+      ],
+      "requirements": [
+        "EVO-R089",
+        "EVO-R090",
+        "EVO-R091",
+        "EVO-R092",
+        "EVO-R093",
+        "EVO-R094"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "EVO-T17",
+      "title": "导航与2.7设计契约迁移",
+      "priority": "P0",
+      "dependencies": [],
+      "requirements": [
+        "EVO-R031",
+        "EVO-R032",
+        "EVO-R033",
+        "EVO-R034",
+        "EVO-R035",
+        "EVO-R036",
+        "EVO-R064"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "EVO-T18",
+      "title": "客户端解析、版本和兼容状态",
+      "priority": "P0",
+      "dependencies": [
+        "EVO-T01",
+        "EVO-T12"
+      ],
+      "requirements": [
+        "EVO-R046",
+        "EVO-R051",
+        "EVO-R056",
+        "EVO-R059",
+        "EVO-R061",
+        "EVO-R063",
+        "EVO-R066",
+        "EVO-R073"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "EVO-T19",
+      "title": "扩展三分类、包详情与A19迁移",
+      "priority": "P0",
+      "dependencies": [
+        "EVO-T02",
+        "EVO-T11",
+        "EVO-T17",
+        "EVO-T18"
+      ],
+      "requirements": [
+        "EVO-R037",
+        "EVO-R038",
+        "EVO-R039",
+        "EVO-R040",
+        "EVO-R041",
+        "EVO-R042",
+        "EVO-R052"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "EVO-T20",
+      "title": "连接列表、详情与分步反馈",
+      "priority": "P0",
+      "dependencies": [
+        "EVO-T03",
+        "EVO-T05",
+        "EVO-T08",
+        "EVO-T18",
+        "EVO-T19"
+      ],
+      "requirements": [
+        "EVO-R043",
+        "EVO-R044",
+        "EVO-R045",
+        "EVO-R046",
+        "EVO-R047",
+        "EVO-R048"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "EVO-T21",
+      "title": "技能、Composer和队列",
+      "priority": "P0",
+      "dependencies": [
+        "EVO-T04",
+        "EVO-T06",
+        "EVO-T18",
+        "EVO-T19"
+      ],
+      "requirements": [
+        "EVO-R049",
+        "EVO-R050",
+        "EVO-R051",
+        "EVO-R052"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "EVO-T22",
+      "title": "专家统一目录和真实组装",
+      "priority": "P1",
+      "dependencies": [
+        "EVO-T06",
+        "EVO-T11",
+        "EVO-T17",
+        "EVO-T18"
+      ],
+      "requirements": [
+        "EVO-R013",
+        "EVO-R053",
+        "EVO-R054"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "EVO-T23",
+      "title": "知识归属、预览与工具目录",
+      "priority": "P0",
+      "dependencies": [
+        "EVO-T02",
+        "EVO-T05",
+        "EVO-T07",
+        "EVO-T08",
+        "EVO-T18"
+      ],
+      "requirements": [
+        "EVO-R055",
+        "EVO-R056",
+        "EVO-R057",
+        "EVO-R058"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "EVO-T24",
+      "title": "Chat输出、轨迹与流式衔接",
+      "priority": "P0",
+      "dependencies": [
+        "EVO-T09",
+        "EVO-T10",
+        "EVO-T12",
+        "EVO-T18"
+      ],
+      "requirements": [
+        "EVO-R067",
+        "EVO-R068",
+        "EVO-R069",
+        "EVO-R070",
+        "EVO-R071",
+        "EVO-R072",
+        "EVO-R073",
+        "EVO-R074",
+        "EVO-R075",
+        "EVO-R095"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "EVO-T25",
+      "title": "审核卡、对照与复核UI",
+      "priority": "P0",
+      "dependencies": [
+        "EVO-T14",
+        "EVO-T24"
+      ],
+      "requirements": [
+        "EVO-R075",
+        "EVO-R076",
+        "EVO-R077",
+        "EVO-R078",
+        "EVO-R079",
+        "EVO-R080",
+        "EVO-R081",
+        "EVO-R082",
+        "EVO-R083"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "EVO-T26",
+      "title": "独立站诊断卡与实验建议",
+      "priority": "P1",
+      "dependencies": [
+        "EVO-T15",
+        "EVO-T24"
+      ],
+      "requirements": [
+        "EVO-R084",
+        "EVO-R085",
+        "EVO-R086",
+        "EVO-R087",
+        "EVO-R088",
+        "EVO-R094"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "EVO-T27",
+      "title": "市场机会、证据与来源卡",
+      "priority": "P1",
+      "dependencies": [
+        "EVO-T16",
+        "EVO-T24"
+      ],
+      "requirements": [
+        "EVO-R089",
+        "EVO-R090",
+        "EVO-R091",
+        "EVO-R092",
+        "EVO-R093",
+        "EVO-R094"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "EVO-T28",
+      "title": "真实动作、通知和用户状态整合",
+      "priority": "P0",
+      "dependencies": [
+        "EVO-T10",
+        "EVO-T19",
+        "EVO-T20",
+        "EVO-T21",
+        "EVO-T23",
+        "EVO-T24"
+      ],
+      "requirements": [
+        "EVO-R059",
+        "EVO-R061",
+        "EVO-R062",
+        "EVO-R063",
+        "EVO-R095"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "EVO-T29",
+      "title": "后端故障注入与服务准入",
+      "priority": "P0",
+      "dependencies": [
+        "EVO-T09",
+        "EVO-T11",
+        "EVO-T14",
+        "EVO-T15",
+        "EVO-T16"
+      ],
+      "requirements": [
+        "EVO-R001",
+        "EVO-R029",
+        "EVO-R030",
+        "EVO-R096"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "EVO-T30",
+      "title": "主题、桌面、安装包与总交付",
+      "priority": "P0",
+      "dependencies": [
+        "EVO-T17",
+        "EVO-T19",
+        "EVO-T20",
+        "EVO-T21",
+        "EVO-T22",
+        "EVO-T23",
+        "EVO-T25",
+        "EVO-T26",
+        "EVO-T27",
+        "EVO-T28",
+        "EVO-T29"
+      ],
+      "requirements": [
+        "EVO-R030",
+        "EVO-R060",
+        "EVO-R064",
+        "EVO-R065",
+        "EVO-R066",
+        "EVO-R096"
+      ],
+      "status": "not-started"
+    }
+  ],
+  "boundary": "Documentation requirements and product tasks only; not product acceptance."
+}
